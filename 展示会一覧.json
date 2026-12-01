@@ -4435,7 +4435,9 @@
         "planned": true,
         "interested": false,
         "ignored": false,
-        "visitDates": []
+        "visitDates": [
+          "2026-12-03"
+        ]
       },
       "_kinds": [
         "exhibition"
