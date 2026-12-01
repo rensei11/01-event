@@ -3017,6 +3017,33 @@
       ]
     },
     {
+      "id": "evt-btob-growth-expo-sales-20270120",
+      "date": "2027-01-20",
+      "endDate": "2027-01-20",
+      "dateText": "1月20日(水)",
+      "name": "BtoB Growth EXPO for Sales",
+      "url": "https://growth-dx.com/seminar/btobgrowthexpo_20270120/",
+      "venue": "大手町プレイス ホール＆カンファレンス（イースト2階）",
+      "conditionLines": [
+        "主催：株式会社Growth DX（グロースディーエックス）",
+        "無料・事前登録制、応募多数時抽選。1/20 9:00締切",
+        "法人所属の営業責任者等向け。競合企業・営業勧誘目的・法人非所属の個人事業主・学生は参加不可の場合あり",
+        "本体14:00～19:00（交流会専用ページでは13:30開始）",
+        "事前申込・当日来場・スポンサーブース3社訪問でAmazonギフトカード1,500円分"
+      ],
+      "rating": "ユーザー評価：同じ運営会社の過去開催が期待を下回ったため、主催者への期待度は低い。今回の内容は未確認。",
+      "nightTime": "17:30～19:00（本体案内17:50開始）",
+      "nightText": "無料の立食交流会、軽食・ドリンクあり。具体的な料理・量・懇親会人数は未確認。交流会単独申込：https://growth-dx.com/seminar/btobgrowthexpo_20270120_meetup/",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": true
+      },
+      "_kinds": [
+        "gathering"
+      ]
+    },
+    {
       "id": "evt-peoplex-dream-conference-20270122",
       "date": "2027-01-22",
       "endDate": "2027-01-22",
