@@ -4690,6 +4690,34 @@
       ]
     },
     {
+      "id": "evt-backoffice-ai-summit-vol3-20270119",
+      "date": "2027-01-19",
+      "endDate": "2027-01-19",
+      "dateText": "1月19日(火)",
+      "name": "バックオフィスAIサミット Vol.3",
+      "url": "https://bakuraku.jp/seminar/backoffice-ai-summit_270119/",
+      "venue": "大手町三井ホール（Otemachi One 3F）",
+      "conditionLines": [
+        "参加無料・事前登録制、全体定員1,000人",
+        "13:20開場、14:00～19:00開催",
+        "経営・管理部門・DX／AI推進担当者対象。個人・同業他社は断られる場合あり",
+        "社用メール必須、名刺2枚持参、途中参加可",
+        "懇親会の飲食のみを目的とした参加は不可"
+      ],
+      "rating": "",
+      "nightTime": "18:15～19:00",
+      "nightText": "懇親会あり。主催者は300名以上との交流を案内。飲食の具体的な品目・量・実参加人数・ノベルティは未確認。前回申込者1,068人。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": true
+      },
+      "_kinds": [
+        "exhibition",
+        "gathering"
+      ]
+    },
+    {
       "id": "evt-gaisyoku-solution-expo-tokyo-20270120",
       "date": "2027-01-20",
       "endDate": "2027-01-21",
