@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-01-web",
+  "dataVersion": "2026-12-02-web",
   "year": 2026,
   "events": [
     {
@@ -4453,7 +4453,9 @@
       "name": "第1回 ホスピタリティテックEXPO",
       "url": "https://www.hospitality-show.jp/tokyo/ja-jp.html",
       "venue": "有明GYM-EX",
-      "conditionLines": [],
+      "conditionLines": [
+        "名前コード：久保 直輝"
+      ],
       "rating": "",
       "nightTime": "",
       "nightText": "",
@@ -4466,7 +4468,10 @@
         "visitDates": [
           "2026-12-03"
         ]
-      }
+      },
+      "_kinds": [
+        "exhibition"
+      ]
     },
     {
       "id": "xls-x-a32b8cf0b2c2",
