@@ -2804,8 +2804,7 @@
         "無料・事前登録制",
         "対象：自動車・航空宇宙・造船・医療技術などの設計・開発技術者、技術責任者、研究者等。専門性が高い",
         "2025年は300人超の登録。2026年の定員・参加人数は未確認",
-        "日英の同時通訳あり",
-        "名前コード：久保 直輝"
+        "日英の同時通訳あり"
       ],
       "rating": "",
       "nightTime": "18:00～20:00",
@@ -2817,7 +2816,10 @@
       },
       "_kinds": [
         "gathering"
-      ]
+      ],
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "historySource": "終了処理"
     },
     {
       "id": "evt-cd75bfbe",
@@ -2836,7 +2838,10 @@
         "planned": false,
         "interested": false,
         "ignored": true
-      }
+      },
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "historySource": "終了処理"
     },
     {
       "id": "evt-amd-advancing-ai-world-tour-japan-2026",
@@ -2861,7 +2866,10 @@
       },
       "_kinds": [
         "gathering"
-      ]
+      ],
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "historySource": "終了処理"
     },
     {
       "id": "evt-retail-commerce-standard-20261203",
@@ -2889,7 +2897,13 @@
       },
       "_kinds": [
         "gathering"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-evt-retail-commerce-standard-20261203"
     },
     {
       "id": "evt-intersystems-japan-forum-20261204",
@@ -2904,8 +2918,7 @@
         "対象：ビジネスパートナー・既存顧客・導入検討者のほか、AI・データ活用／データプラットフォームに関心のある方",
         "セミナー13:00～17:45（受付12:30）／懇親会17:45～20:00",
         "使用する具体的なホール・ルーム、懇親会参加人数・料理・飲料・アルコール提供は未確認",
-        "クローク運営用設備（ハンガーラック・クローク札）は会場側にあり。ただし主催者が当日クロークを設けるかは未確認",
-        "名前コード：久保 直輝"
+        "クローク運営用設備（ハンガーラック・クローク札）は会場側にあり。ただし主催者が当日クロークを設けるかは未確認"
       ],
       "rating": "",
       "nightTime": "17:45～20:00",
@@ -2917,7 +2930,10 @@
         "planned": false,
         "interested": false,
         "ignored": true
-      }
+      },
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "historySource": "終了処理"
     },
     {
       "id": "evt-6ed32ae9",

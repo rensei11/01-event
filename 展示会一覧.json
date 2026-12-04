@@ -4387,7 +4387,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-a1563d1915b4"
     },
     {
       "id": "xls-x-29fc998eb149",
@@ -4415,7 +4421,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-29fc998eb149"
     },
     {
       "id": "xls-x-245acb60cdfc",
@@ -4443,7 +4455,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-245acb60cdfc"
     },
     {
       "id": "xls-x-7066c89a8214",
@@ -4471,7 +4489,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-7066c89a8214"
     },
     {
       "id": "xls-x-a32b8cf0b2c2",

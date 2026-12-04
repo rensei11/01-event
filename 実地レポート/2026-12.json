@@ -1,0 +1,96 @@
+{
+  "year": 2026,
+  "month": 12,
+  "reports": [
+    {
+      "id": "rep-web-xls-x-a1563d1915b4",
+      "date": "2026-12-03",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "dateText": "12/03",
+      "scheduledDate": "2026-12-02",
+      "scheduledEndDate": "2026-12-04",
+      "scheduledDateText": "12月2日(水)～12月4日(金)",
+      "name": "BEYOND SDGs エコプロ(旧SDGs Week EXPO)",
+      "url": "https://messe.nikkei.co.jp/sdgs/",
+      "venue": "東京ビックサイト 東1-3,7ホール",
+      "rating": "E",
+      "category": "exhibition",
+      "report": "エコリサイクル啓発展示会。社会科見学招待の小中高生が非常に多く、正直社会人が行く意味があるか懐疑的（アンケートも子供招待枠の増減についての設問があった）\n自治体ブースでスタンプを集めても去年と同じで景品がしょぼく、啓発ブースのノートなどもあまり回収できず、ロッテのセミナーでチョコを貰った程度。",
+      "source": "終了処理"
+    },
+    {
+      "id": "rep-web-xls-x-29fc998eb149",
+      "date": "2026-12-03",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "dateText": "12/03",
+      "scheduledDate": "2026-12-02",
+      "scheduledEndDate": "2026-12-04",
+      "scheduledDateText": "12月2日(水)～12月4日(金)",
+      "name": "COMNEXT 2026",
+      "url": "https://www.cbw-expo.jp/",
+      "venue": "東京ビッグサイト 西3・4ホール",
+      "rating": "F",
+      "category": "exhibition",
+      "report": "RXの通信系展示会。ほとんど見るものはないし、ないようもわからなかった。配布も良いもの無し。",
+      "source": "終了処理"
+    },
+    {
+      "id": "rep-web-xls-x-245acb60cdfc",
+      "date": "2026-12-03",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "dateText": "12/03",
+      "scheduledDate": "2026-12-02",
+      "scheduledEndDate": "2026-12-04",
+      "scheduledDateText": "12月2日(水)～12月4日(金)",
+      "name": "JAPAN BUILD TOKYO 2026",
+      "url": "https://www.japan-build.jp/tokyo/ja-jp.html",
+      "venue": "東京ビッグサイト 西1・2 南1-4ホール",
+      "rating": "E",
+      "category": "exhibition",
+      "report": "ビル関連の展示会。去年は大量のお菓子を配っていたが今年はそんなことなかった、効果の薄さに気づいたか？公式のフォローキャンペーンの菓子だけはやたら豪華（ピュレグミプレミアムやチーザなどを一袋）あとインフォメーションでランチ券引き換え画像みせるだけで500円分もらえたので2カ所のインフォを2周して2000円分取ってルーローハンと角煮饅を買ったがルーローハンのコメがあまりにも不味すぎて残念。",
+      "source": "終了処理"
+    },
+    {
+      "id": "rep-web-evt-retail-commerce-standard-20261203",
+      "date": "2026-12-03",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "dateText": "12/03",
+      "scheduledDate": "2026-12-03",
+      "scheduledEndDate": "2026-12-03",
+      "scheduledDateText": "12月3日(木)",
+      "name": "Retail & Commerce Standard 2026（リテール＆コマース・スタンダード）懇親会",
+      "url": "https://event.shoeisha.jp/mzday/rcs2026",
+      "venue": "JPタワー ホール＆カンファレンス（KITTE 4階・東京駅）",
+      "rating": "F",
+      "category": "gathering",
+      "report": "17時ごろに到着。ビックカメラのセミナーを聞くが懐疑的に感じた。抽選制の懇親会に当選したので足を運んだが懇親会場が狭すぎる上にリストバンドを付けて目立つ雰囲気、立食だがテーブル指定などもされており交流する雰囲気が高すぎたためウィスキーをロックで1杯飲んでそのまま帰った、テーブルのケータリング料理はまだラップが取れていないのでわからなかった。",
+      "source": "終了処理"
+    },
+    {
+      "id": "rep-web-xls-x-7066c89a8214",
+      "date": "2026-12-03",
+      "visitDates": [
+        "2026-12-03"
+      ],
+      "dateText": "12/03",
+      "scheduledDate": "2026-12-02",
+      "scheduledEndDate": "2026-12-04",
+      "scheduledDateText": "12月2日(水)～12月4日(金)",
+      "name": "第1回 ホスピタリティテックEXPO",
+      "url": "https://www.hospitality-show.jp/tokyo/ja-jp.html",
+      "venue": "有明GYM-EX",
+      "rating": "F",
+      "category": "exhibition",
+      "report": "ホテルや外食などの機能の展示会。行く気は無かったがビックサイトのイベントが思った以上に退屈だったので歩いて寄った。しかし案の定大したものはなかった。以前みたロボットのドリンク提供コーナーがあったが特に進歩してなかった。",
+      "source": "終了処理"
+    }
+  ]
+}
