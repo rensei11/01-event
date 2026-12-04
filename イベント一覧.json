@@ -3090,6 +3090,32 @@
       ]
     },
     {
+      "id": "evt-jsfc-20270122",
+      "date": "2027-01-22",
+      "endDate": "2027-01-22",
+      "dateText": "1月22日(金)",
+      "name": "情シス・セキュリティ FUTURE CONFERENCE 2027 冬 in 東京",
+      "url": "https://event-page.jp/jsfc",
+      "venue": "虎ノ門ヒルズフォーラム5階",
+      "conditionLines": [
+        "主催：スマートキャンプ株式会社（AI BUSINESS CONFERENCE 2027 春と同じ主催会社）。無料・事前申込制。情報システム・セキュリティ部門の決裁者・実務担当者向け。",
+        "【主目的：紹介キャンペーンのギフト】2026/12/4ユーザー指摘：紹介特典の金額が高い。公式サイト本文を取得できず、具体的な金額、対象者、抽選有無、受取条件は未確認。別イベントの4,000円を流用しない。",
+        "主催者公式発表：https://prtimes.jp/main/html/rd/p/000000344.000012765.html"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "講演・展示ブース・参加者同士の交流あり。独立した懇親会の時刻、飲食提供は未確認。",
+      "planning": {
+        "planned": false,
+        "interested": true,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "gathering"
+      ]
+    },
+    {
       "id": "evt-ai-business-conference-20270216",
       "date": "2027-02-16",
       "endDate": "2027-02-17",
@@ -3106,32 +3132,6 @@
       "rating": "",
       "nightTime": "2/17 18:00～20:00（予定）",
       "nightText": "ビジネス交流会：無料・事前審査登録制。従業員50名以上の法人・組織に所属する課長職以上が対象。本体参加必須、登録時に交流会希望を選択し審査通過後に別途登録。料理内容未確認。\n別途15:00～17:00の無料ハッピーアワー（受付のチケットでアルコールを含むドリンク1杯、全来場者対象）あり。",
-      "planning": {
-        "planned": false,
-        "interested": true,
-        "ignored": false,
-        "visitDates": []
-      },
-      "_kinds": [
-        "gathering"
-      ]
-    },
-    {
-      "id": "evt-jsfc-20270122",
-      "date": "2027-01-22",
-      "endDate": "2027-01-22",
-      "dateText": "1月22日(金)",
-      "name": "情シス・セキュリティ FUTURE CONFERENCE 2027 冬 in 東京",
-      "url": "https://event-page.jp/jsfc",
-      "venue": "虎ノ門ヒルズフォーラム5階",
-      "conditionLines": [
-        "主催：スマートキャンプ株式会社（AI BUSINESS CONFERENCE 2027 春と同じ主催会社）。無料・事前申込制。情報システム・セキュリティ部門の決裁者・実務担当者向け。",
-        "【主目的：紹介キャンペーンのギフト】2026/12/4ユーザー指摘：紹介特典の金額が高い。公式サイト本文を取得できず、具体的な金額、対象者、抽選有無、受取条件は未確認。別イベントの4,000円を流用しない。",
-        "主催者公式発表：https://prtimes.jp/main/html/rd/p/000000344.000012765.html"
-      ],
-      "rating": "",
-      "nightTime": "",
-      "nightText": "講演・展示ブース・参加者同士の交流あり。独立した懇親会の時刻、飲食提供は未確認。",
       "planning": {
         "planned": false,
         "interested": true,
