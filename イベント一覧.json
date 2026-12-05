@@ -2979,6 +2979,30 @@
       }
     },
     {
+      "id": "evt-ndv-ttw-5-20261209",
+      "date": "2026-12-09",
+      "endDate": "2026-12-09",
+      "dateText": "12月9日(水)",
+      "name": "Tokyo Tech Week Connect ビジネスネットワーキング（NTTドコモ・ベンチャーズ）",
+      "url": "https://4s.link/ja/ndv-ttw-5",
+      "venue": "東京コンベンションホール 大ホール（京橋・東京スクエアガーデン5階）",
+      "conditionLines": [
+        "無料・主催者承認制。申請済み、承認待ち（12/6時点）",
+        "4Sサイト内でも承認結果を確認"
+      ],
+      "rating": "",
+      "nightTime": "18:00～20:00",
+      "nightText": "18:00～18:30 ウェルカムドリンク\n18:30～20:00 乾杯挨拶・立食交流会・クロージング\n料理内容は未確認。スタートアップブース展示は15:00開始。",
+      "planning": {
+        "planned": true,
+        "interested": false,
+        "ignored": false
+      },
+      "_kinds": [
+        "gathering"
+      ]
+    },
+    {
       "id": "evt-cisco-connect-japan-20261210",
       "date": "2026-12-10",
       "endDate": "2026-12-10",
