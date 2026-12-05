@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-04-web",
+  "dataVersion": "2026-12-05-web",
   "year": 2026,
   "events": [
     {
@@ -5107,32 +5107,6 @@
       ]
     },
     {
-      "id": "evt-foodstyle-japan-tokyo-20271012",
-      "date": "2027-10-12",
-      "endDate": "2027-10-14",
-      "dateText": "10月12日(火)～14日(木)",
-      "name": "FOOD STYLE JAPAN 2027 東京（ラーメン産業展等を含む）",
-      "url": "https://foodstyle.jp/tokyo/",
-      "venue": "東京ビッグサイト（使用ホール未発表）",
-      "conditionLines": [
-        "2027/10/12～14、10:00～17:00（最終日16:00）予定",
-        "外食・中食・小売の食品・飲料・設備等の商談展示会",
-        "公式：事前登録制・業界関係者向け。2027年の無料招待券／料金条件は未確認",
-        "ラーメン産業展・食品包装資材＆機械展等の同時開催構成は別件として水増ししない"
-      ],
-      "rating": "",
-      "nightTime": "",
-      "nightText": "食品・飲料系の出展もあるが、試食や懇親会の2027年内容は未確認。",
-      "planning": {
-        "planned": false,
-        "interested": true,
-        "ignored": false
-      },
-      "_kinds": [
-        "exhibition"
-      ]
-    },
-    {
       "id": "evt-smts-fresh-solution-20270728",
       "date": "2027-07-28",
       "endDate": "2027-07-30",
@@ -5154,6 +5128,32 @@
         "interested": true,
         "ignored": false,
         "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-foodstyle-japan-tokyo-20271012",
+      "date": "2027-10-12",
+      "endDate": "2027-10-14",
+      "dateText": "10月12日(火)～14日(木)",
+      "name": "FOOD STYLE JAPAN 2027 東京（ラーメン産業展等を含む）",
+      "url": "https://foodstyle.jp/tokyo/",
+      "venue": "東京ビッグサイト（使用ホール未発表）",
+      "conditionLines": [
+        "2027/10/12～14、10:00～17:00（最終日16:00）予定",
+        "外食・中食・小売の食品・飲料・設備等の商談展示会",
+        "公式：事前登録制・業界関係者向け。2027年の無料招待券／料金条件は未確認",
+        "ラーメン産業展・食品包装資材＆機械展等の同時開催構成は別件として水増ししない"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "食品・飲料系の出展もあるが、試食や懇親会の2027年内容は未確認。",
+      "planning": {
+        "planned": false,
+        "interested": true,
+        "ignored": false
       },
       "_kinds": [
         "exhibition"

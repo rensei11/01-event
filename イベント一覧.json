@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-04-web",
+  "dataVersion": "2026-12-05-web",
   "year": 2026,
   "events": [
     {
@@ -2985,7 +2985,7 @@
       "dateText": "12月9日(水)",
       "name": "Tokyo Tech Week Connect ビジネスネットワーキング（NTTドコモ・ベンチャーズ）",
       "url": "https://4s.link/ja/ndv-ttw-5",
-      "venue": "東京コンベンションホール 大ホール（京橋・東京スクエアガーデン5階）",
+      "venue": "東京コンベンションホール （東京スクエアガーデン5階）",
       "conditionLines": [
         "無料・主催者承認制。申請済み、承認待ち（12/6時点）",
         "4Sサイト内でも承認結果を確認"
