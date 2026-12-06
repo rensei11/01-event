@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-05-web",
+  "dataVersion": "2026-12-06-web",
   "year": 2026,
   "events": [
     {
@@ -5137,8 +5137,8 @@
       "id": "evt-foodstyle-japan-tokyo-20271012",
       "date": "2027-10-12",
       "endDate": "2027-10-14",
-      "dateText": "10月12日(火)～14日(木)",
-      "name": "FOOD STYLE JAPAN 2027 東京（ラーメン産業展等を含む）",
+      "dateText": "10月12日(火)～10月14日(木)",
+      "name": "FOOD STYLE JAPAN 2027 東京",
       "url": "https://foodstyle.jp/tokyo/",
       "venue": "東京ビッグサイト（使用ホール未発表）",
       "conditionLines": [
@@ -5149,7 +5149,7 @@
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "食品・飲料系の出展もあるが、試食や懇親会の2027年内容は未確認。",
+      "nightText": "",
       "planning": {
         "planned": false,
         "interested": true,
