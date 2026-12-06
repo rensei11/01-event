@@ -667,30 +667,6 @@
       "historySource": "終了処理"
     },
     {
-      "id": "evt-material-matters-20260930",
-      "date": "2026-09-30",
-      "dateText": "9月30日(水)",
-      "name": "Material Matters",
-      "url": "https://lingble.jp/event",
-      "venue": "渋谷PARCO DGビル18階",
-      "conditionLines": [
-        "無料・事前登録",
-        "承認制",
-        "繊維・素材・アパレル・地域産業・金融・投資・AI/EC関係者向け"
-      ],
-      "rating": "C。無料でドリンク＋軽食付きだが、Networkingが17時までで夜条件に弱く、承認制。",
-      "nightTime": "16:00～17:00",
-      "nightText": "Networking。ドリンク＋軽食を公式明記。",
-      "planning": {
-        "planned": false,
-        "interested": false,
-        "ignored": true
-      },
-      "attendanceStatus": "not_attended",
-      "visitDates": [],
-      "historySource": "終了処理"
-    },
-    {
       "id": "evt-c8cedbcd3fdd",
       "date": "2026-09-30",
       "name": "Stripe Tour Tokyo 2026",
