@@ -4818,19 +4818,67 @@
       "nightText": "レセプション併催。日程・時間・無料参加可否未公表。入場料金不明。"
     },
     {
+      "id": "evt-nepcon-automotive-fiweek-20270217",
+      "date": "2027-02-17",
+      "endDate": "2027-02-19",
+      "dateText": "2月17日(水)～19日(金)",
+      "name": "ネプコン ジャパン／オートモーティブ ワールド／ファクトリーイノベーション Week 2027",
+      "url": "https://www.nepconjapan.jp/tokyo/ja-jp.html",
+      "venue": "東京ビッグサイト 東1～8・南1～4ホール（合同3展）",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "3展共通登録。早期登録無料、期限後5,500円。無料期限の公式表示に相違あり（2/14・2/15等）。早めの登録推奨。光電融合の特別企画あり。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-cosme-week-20270217",
+      "date": "2027-02-17",
+      "endDate": "2027-02-19",
+      "dateText": "2月17日(水)～19日(金)",
+      "name": "COSME Week 東京2027（国際化粧品展・化粧品開発展ほか）",
+      "url": "https://www.cosme-week.jp/tokyo/ja-jp.html",
+      "venue": "東京ビッグサイト 西1～4ホール",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "2/16まで登録無料、以降5,500円。化粧品・ヘアケア・開発・マーケティング展。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
       "id": "evt-gourmetshow-spring-20270224",
       "date": "2027-02-24",
       "endDate": "2027-02-26",
       "dateText": "2月24日(水)～26日(金)",
-      "name": "第41回 グルメショー春2027",
-      "url": "https://www.gourmetshow.jp/41gs_lp/",
-      "venue": "東京ビッグサイト（使用ホール未公表）",
+      "name": "東京インターナショナル・ギフト・ショー春2027（グルメショー／LIFE×DESIGN等）",
+      "url": "https://www.giftshow.co.jp/tigs/103tigs/outline.htm",
+      "venue": "東京ビッグサイト 東1～8・西1～4ホール、アトリウム",
       "conditionLines": [
         "10:00～18:00（最終17:00）"
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "食品商談展。第39回春36,129人来場。無料招待・登録方法未確認。本人評価：グルメショー／ギフトショー系は以前の印象が良くない。",
+      "nightText": "無料登録・招待状請求受付中。合同約3,000社予定。第41回グルメショー、LIFE×DESIGN、LIVING & DESIGN併催。グルメショー前々回36,129人。本人評価：グルメショー／ギフトショー系は以前の印象が良くない。",
       "planning": {
         "planned": false,
         "interested": false,
@@ -4849,11 +4897,37 @@
       "url": "https://www.am-expo.jp/tokyo-1/ja-jp.html",
       "venue": "東京ビッグサイト 南1・2ホール",
       "conditionLines": [
-        "10:00～18:00（最終日17:00終了）"
+        "10:00～18:00（最終日17:00終了）",
+        "一般参加可"
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "povoの番号使用予定。",
+      "nightText": "povoの番号使用予定。\n来場無料。株フェス併催（2/26～27）。",
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-kabufes-tokyo-20270226",
+      "date": "2027-02-26",
+      "endDate": "2027-02-27",
+      "dateText": "2月26日(金)～27日(土)",
+      "name": "株フェス（第1回 IR・株式投資フェス 東京）",
+      "url": "https://www.am-expo.jp/kabufes/ja-jp.html",
+      "venue": "東京ビッグサイト 南3ホール",
+      "conditionLines": [
+        "開催時間未定",
+        "一般参加可"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "初開催・来場無料。120社・15,000人予定。株式投資家交流会等を予定（日時・参加条件未確認）。来場登録方法未確認。資産運用EXPO併催。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
       "_kinds": [
         "exhibition"
       ]
