@@ -5107,6 +5107,24 @@
       ]
     },
     {
+      "id": "evt-am-expo-summer-20270709",
+      "date": "2027-07-09",
+      "endDate": "2027-07-11",
+      "dateText": "7月9日(金)～11日(日)",
+      "name": "資産運用EXPO【夏】",
+      "url": "https://www.am-expo.jp/tokyo-2/ja-jp.html",
+      "venue": "東京ビッグサイト 南3・4ホール",
+      "conditionLines": [
+        "10:00～18:00（最終日17:00終了）"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "povoの番号使用予定。",
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
       "id": "evt-web-mwyme218-oyvcy8",
       "attendanceStatus": "",
       "visitDates": [],
