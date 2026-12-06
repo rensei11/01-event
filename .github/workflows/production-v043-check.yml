@@ -98,7 +98,7 @@ jobs:
           JS
           node /tmp/verify-production.cjs
 
-      - name: Verify actual preview Big Sight week arrow geometry and navigation
+      - name: Verify actual production and preview Big Sight week arrow geometry and navigation
         run: |
           cat > /tmp/verify-bigsight-arrows.cjs <<'JS'
           const {chromium}=require(process.cwd()+'/node_modules/playwright');
@@ -106,11 +106,16 @@ jobs:
           (async()=>{
             const browser=await chromium.launch({headless:true});
             try{
-              for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
+              for(const url of ['https://rensei11.github.io/01-event/','https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html')]) for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
                 const page=await browser.newPage({viewport,locale:'ja-JP'});
-                const url='https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html');
-                await page.goto(url+'?arrow-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
-                assert.equal(await page.locator('#bigsightWeekPrev svg').count(),1,'Expected updated preview arrow');
+                let deployed=false;
+                for(let i=0;i<25;i++){
+                  await page.goto(url+'?arrow-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
+                  if(await page.locator('#bigsightWeekPrev svg').count()===1 && await page.locator('#bigsightWeekNext svg').count()===1){deployed=true;break;}
+                  await page.waitForTimeout(3000);
+                }
+                assert(deployed,'Updated arrows not deployed: '+url);
+                console.log('ARROW TARGET',url,viewport.width);
                 await page.evaluate(()=>{activeBigSightWeekKey='2027-03-15';openBigSightTrial()});
                 const measures=await page.evaluate(()=>{
                   const get=(id)=>{
