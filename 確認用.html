@@ -1496,7 +1496,385 @@ const BIGSIGHT_WEEK_0222_BLOCKS=[
   }
 ];
 
-const BIGSIGHT_WEEK_KEYS=[BIGSIGHT_PREV_WEEK_START,BIGSIGHT_TRIAL_WEEK_START,BIGSIGHT_NEXT_WEEK_START,BIGSIGHT_FOLLOWING_WEEK_START,BIGSIGHT_WEEK_1123_START,BIGSIGHT_WEEK_1130_START,BIGSIGHT_WEEK_1207_START,BIGSIGHT_WEEK_1214_START,BIGSIGHT_WEEK_1221_START,BIGSIGHT_WEEK_1228_START,BIGSIGHT_WEEK_0104_START,BIGSIGHT_WEEK_0111_START,BIGSIGHT_WEEK_0118_START,BIGSIGHT_WEEK_0125_START,BIGSIGHT_WEEK_0201_START,BIGSIGHT_WEEK_0208_START,BIGSIGHT_WEEK_0215_START,BIGSIGHT_WEEK_0222_START];
+const BIGSIGHT_WEEK_0301_START="2027-03-01";
+const BIGSIGHT_WEEK_0301_DATES=["2027-03-01","2027-03-02","2027-03-03","2027-03-04","2027-03-05","2027-03-06","2027-03-07"];
+const BIGSIGHT_WEEK_0301_BLOCKS=[
+  {
+    "id": "nikkei-2027",
+    "name": "日経メッセ2027",
+    "url": "https://messe.nikkei.co.jp/tokyo/",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "W1",
+      "W2",
+      "W3",
+      "W4"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-02",
+      "2027-03-03",
+      "2027-03-04",
+      "2027-03-05"
+    ]
+  },
+  {
+    "id": "nikkei-heat-prep-2027",
+    "name": "日経メッセ・熱中症対策EXPO（搬入）",
+    "url": "https://messe.nikkei.co.jp/2027/yoko_nt2027_j.pdf",
+    "halls": [
+      "E7"
+    ],
+    "prep": [
+      "2027-03-01"
+    ],
+    "event": []
+  },
+  {
+    "id": "marathon-expo-2027",
+    "name": "東京マラソンEXPO 2027",
+    "url": "https://www.marathon.tokyo/expo/",
+    "halls": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "prep": [
+      "2027-03-02",
+      "2027-03-03"
+    ],
+    "event": [
+      "2027-03-04",
+      "2027-03-05",
+      "2027-03-06"
+    ]
+  },
+  {
+    "id": "foodex-2027",
+    "name": "FOODEX JAPAN 2027（搬入）",
+    "url": "https://foodex.jma.or.jp/",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "W1",
+      "W2",
+      "W3",
+      "W4"
+    ],
+    "prep": [
+      "2027-03-06",
+      "2027-03-07"
+    ],
+    "event": []
+  },
+  {
+    "id": "idoll79",
+    "name": "I・Doll VOL.79",
+    "url": "https://i-doll.jp/",
+    "halls": [
+      "S3",
+      "S4"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-07"
+    ]
+  }
+];
+const BIGSIGHT_WEEK_0308_START="2027-03-08";
+const BIGSIGHT_WEEK_0308_DATES=["2027-03-08","2027-03-09","2027-03-10","2027-03-11","2027-03-12","2027-03-13","2027-03-14"];
+const BIGSIGHT_WEEK_0308_BLOCKS=[
+  {
+    "id": "foodex-2027",
+    "name": "FOODEX JAPAN 2027",
+    "url": "https://foodex.jma.or.jp/",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "W1",
+      "W2",
+      "W3",
+      "W4"
+    ],
+    "prep": [
+      "2027-03-08"
+    ],
+    "event": [
+      "2027-03-09",
+      "2027-03-10",
+      "2027-03-11",
+      "2027-03-12"
+    ]
+  },
+  {
+    "id": "hcj-2027",
+    "name": "HCJ2027（搬入・13日は6小間以上）",
+    "url": "https://hcj.jma.or.jp/",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "prep": [
+      "2027-03-13",
+      "2027-03-14"
+    ],
+    "event": []
+  },
+  {
+    "id": "growth-dxpo-2027",
+    "name": "グロース就活DXPO’27 春",
+    "url": "https://growth.dxpo.jp/real/",
+    "halls": [
+      "S1"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-14"
+    ]
+  }
+];
+const BIGSIGHT_WEEK_0315_START="2027-03-15";
+const BIGSIGHT_WEEK_0315_DATES=["2027-03-15","2027-03-16","2027-03-17","2027-03-18","2027-03-19","2027-03-20","2027-03-21"];
+const BIGSIGHT_WEEK_0315_BLOCKS=[
+  {
+    "id": "hcj-2027",
+    "name": "HCJ2027",
+    "url": "https://hcj.jma.or.jp/",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6"
+    ],
+    "prep": [
+      "2027-03-15"
+    ],
+    "event": [
+      "2027-03-16",
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19"
+    ]
+  },
+  {
+    "id": "isiex-bousai-2027",
+    "name": "国際宇宙産業展／防災産業展／G空間EXPO等",
+    "url": "https://biz.nikkan.co.jp/eve/isiex/overview.html",
+    "halls": [
+      "E7",
+      "E8"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19"
+    ]
+  },
+  {
+    "id": "health-care-2027",
+    "name": "健康博覧会／Care Show Japan",
+    "url": "https://www.this.ne.jp/",
+    "halls": [
+      "W1",
+      "W2"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19"
+    ]
+  },
+  {
+    "id": "smart-logistics-dx-2027",
+    "name": "スマート物流EXPO／製造業DX展＋／建設DX展＋（主催予定図）",
+    "url": "https://www.smart-logistic.jp/tokyo/ja-jp.html",
+    "halls": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19"
+    ]
+  },
+  {
+    "id": "marketing-ecommerce-2027",
+    "name": "マーケティング・テクノロジーフェア／イーコマースフェア",
+    "url": "https://www.tfm-japan.com/",
+    "halls": [
+      "W3",
+      "W4"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-18",
+      "2027-03-19"
+    ]
+  },
+  {
+    "id": "antique-world-2027",
+    "name": "第11回 有明骨董ワールド",
+    "url": "https://www.kottouichi.com/",
+    "halls": [
+      "W3"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-20",
+      "2027-03-21"
+    ]
+  },
+  {
+    "id": "haru-comic-2027",
+    "name": "HARU COMIC CITY 東京2027",
+    "url": "https://www.akaboo.jp/event/item/20207630.html",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-21"
+    ]
+  }
+];
+const BIGSIGHT_WEEK_0322_START="2027-03-22";
+const BIGSIGHT_WEEK_0322_DATES=["2027-03-22","2027-03-23","2027-03-24","2027-03-25","2027-03-26","2027-03-27","2027-03-28"];
+const BIGSIGHT_WEEK_0322_BLOCKS=[
+  {
+    "id": "antique-world-2027",
+    "name": "第11回 有明骨董ワールド",
+    "url": "https://www.kottouichi.com/",
+    "halls": [
+      "W3"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-22"
+    ]
+  },
+  {
+    "id": "smart-energy-2027",
+    "name": "SMART ENERGY WEEK／サステナブル経営WEEK",
+    "url": "https://www.wsew.jp/spring/ja-jp.html",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5",
+      "E6",
+      "E7",
+      "E8",
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-26"
+    ]
+  },
+  {
+    "id": "motorcycle-show-2027",
+    "name": "第54回 東京モーターサイクルショー",
+    "url": "https://www.motorcycleshow.org/outline/",
+    "halls": [
+      "W1",
+      "W2",
+      "W3",
+      "W4"
+    ],
+    "prep": [
+      "2027-03-24",
+      "2027-03-25"
+    ],
+    "event": [
+      "2027-03-26",
+      "2027-03-27",
+      "2027-03-28"
+    ]
+  }
+];
+const BIGSIGHT_WEEK_0329_START="2027-03-29";
+const BIGSIGHT_WEEK_0329_DATES=["2027-03-29","2027-03-30","2027-03-31","2027-04-01","2027-04-02","2027-04-03","2027-04-04"];
+const BIGSIGHT_WEEK_0329_BLOCKS=[
+  {
+    "id": "toho-tradeshow-2027",
+    "name": "2027トーホーグループ総合展示商談会",
+    "url": "https://tcc.to-ho.co.jp/exhibition.html",
+    "halls": [
+      "W4"
+    ],
+    "prep": [],
+    "event": [
+      "2027-03-31"
+    ]
+  },
+  {
+    "id": "interpets-2027",
+    "name": "インターペット東京2027（4月会期）",
+    "url": "https://interpets.jp.messefrankfurt.com/tokyo/ja/facts-figures.html",
+    "halls": [
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E7",
+      "E8"
+    ],
+    "prep": [],
+    "event": [
+      "2027-04-01",
+      "2027-04-02",
+      "2027-04-03",
+      "2027-04-04"
+    ]
+  }
+];
+
+const BIGSIGHT_WEEK_KEYS=[BIGSIGHT_PREV_WEEK_START,BIGSIGHT_TRIAL_WEEK_START,BIGSIGHT_NEXT_WEEK_START,BIGSIGHT_FOLLOWING_WEEK_START,BIGSIGHT_WEEK_1123_START,BIGSIGHT_WEEK_1130_START,BIGSIGHT_WEEK_1207_START,BIGSIGHT_WEEK_1214_START,BIGSIGHT_WEEK_1221_START,BIGSIGHT_WEEK_1228_START,BIGSIGHT_WEEK_0104_START,BIGSIGHT_WEEK_0111_START,BIGSIGHT_WEEK_0118_START,BIGSIGHT_WEEK_0125_START,BIGSIGHT_WEEK_0201_START,BIGSIGHT_WEEK_0208_START,BIGSIGHT_WEEK_0215_START,BIGSIGHT_WEEK_0222_START,BIGSIGHT_WEEK_0301_START,BIGSIGHT_WEEK_0308_START,BIGSIGHT_WEEK_0315_START,BIGSIGHT_WEEK_0322_START,BIGSIGHT_WEEK_0329_START];
 let activeBigSightWeekKey=BIGSIGHT_TRIAL_WEEK_START;
 function bigsightActiveDates(){
   if(activeBigSightWeekKey===BIGSIGHT_PREV_WEEK_START)return BIGSIGHT_PREV_DATES;
@@ -1516,6 +1894,11 @@ function bigsightActiveDates(){
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0208_START)return BIGSIGHT_WEEK_0208_DATES;
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0215_START)return BIGSIGHT_WEEK_0215_DATES;
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0222_START)return BIGSIGHT_WEEK_0222_DATES;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0301_START)return BIGSIGHT_WEEK_0301_DATES;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0308_START)return BIGSIGHT_WEEK_0308_DATES;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0315_START)return BIGSIGHT_WEEK_0315_DATES;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0322_START)return BIGSIGHT_WEEK_0322_DATES;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0329_START)return BIGSIGHT_WEEK_0329_DATES;
   return BIGSIGHT_TRIAL_DATES;
 }
 function bigsightActiveBlocks(){
@@ -1536,6 +1919,11 @@ function bigsightActiveBlocks(){
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0208_START)return BIGSIGHT_WEEK_0208_BLOCKS;
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0215_START)return BIGSIGHT_WEEK_0215_BLOCKS;
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0222_START)return BIGSIGHT_WEEK_0222_BLOCKS;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0301_START)return BIGSIGHT_WEEK_0301_BLOCKS;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0308_START)return BIGSIGHT_WEEK_0308_BLOCKS;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0315_START)return BIGSIGHT_WEEK_0315_BLOCKS;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0322_START)return BIGSIGHT_WEEK_0322_BLOCKS;
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0329_START)return BIGSIGHT_WEEK_0329_BLOCKS;
   return BIGSIGHT_TRIAL_BLOCKS;
 }
 function bigsightActiveHolidays(){
@@ -1545,6 +1933,8 @@ function bigsightActiveHolidays(){
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0111_START)return ['2027-01-11'];
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0208_START)return ['2027-02-11'];
   if(activeBigSightWeekKey===BIGSIGHT_WEEK_0222_START)return ['2027-02-23'];
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0315_START)return ['2027-03-21'];
+  if(activeBigSightWeekKey===BIGSIGHT_WEEK_0322_START)return ['2027-03-22'];
   return [];
 }
 
