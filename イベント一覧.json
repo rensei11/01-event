@@ -744,31 +744,6 @@
       "historySource": "終了処理"
     },
     {
-      "id": "evt-jetro-coolwater-networking-20261001",
-      "date": "2026-10-01",
-      "dateText": "10月1日(木)",
-      "name": "3rd Annual Investor Networking Night by JETRO & Coolwater Capital",
-      "url": "https://luma.com/avdtjof1",
-      "venue": "JETRO Innovation Garden（ARK森ビル）",
-      "conditionLines": [
-        "無料掲載あり",
-        "Private Event・主催者承認制",
-        "VC・CVC・事業会社・PE投資家・サービスプロバイダー向け",
-        "9/24確認時点で69名参加表示"
-      ],
-      "rating": "C。ドリンク＋軽食付きの2時間Networkingだが、69名規模かつPrivate Event・承認制でユーザー基準では大幅減点。",
-      "nightTime": "18:00～20:00",
-      "nightText": "Investor Networking Night。ドリンク＋軽食を明記。",
-      "planning": {
-        "planned": false,
-        "interested": false,
-        "ignored": true
-      },
-      "attendanceStatus": "not_attended",
-      "visitDates": [],
-      "historySource": "終了処理"
-    },
-    {
       "id": "evt-medigo-20261001",
       "date": "2026-10-01",
       "dateText": "10月1日(木)",
