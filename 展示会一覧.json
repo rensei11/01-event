@@ -4803,19 +4803,28 @@
       }
     },
     {
-      "id": "evt-smts-20270217",
+      "id": "evt-cosme-week-20270217",
       "date": "2027-02-17",
       "endDate": "2027-02-19",
       "dateText": "2月17日(水)～19日(金)",
-      "name": "第61回 スーパーマーケット・トレードショー2027(SMTS2027)",
-      "url": "https://www.smts.jp/",
-      "venue": "幕張メッセ 全館",
+      "name": "COSME Week 東京2027（国際化粧品展・化粧品開発展ほか）",
+      "url": "https://www.cosme-week.jp/tokyo/ja-jp.html",
+      "venue": "東京ビッグサイト 西1～4ホール",
       "conditionLines": [
-        "10:00～17:00（最終16:00）"
+        "10:00～17:00"
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "出展企業・こだわり食品フェアの招待コード配布待ち。来場登録1月上旬予定。レセプション併催（日程・時間・無料参加可否未公表）。入場料金不明。"
+      "nightText": "2/16まで登録無料、以降5,500円。化粧品・ヘアケア・開発・マーケティング展。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
     },
     {
       "id": "evt-nepcon-automotive-fiweek-20270217",
@@ -4842,28 +4851,19 @@
       ]
     },
     {
-      "id": "evt-cosme-week-20270217",
+      "id": "evt-smts-20270217",
       "date": "2027-02-17",
       "endDate": "2027-02-19",
       "dateText": "2月17日(水)～19日(金)",
-      "name": "COSME Week 東京2027（国際化粧品展・化粧品開発展ほか）",
-      "url": "https://www.cosme-week.jp/tokyo/ja-jp.html",
-      "venue": "東京ビッグサイト 西1～4ホール",
+      "name": "第61回 スーパーマーケット・トレードショー2027(SMTS2027)",
+      "url": "https://www.smts.jp/",
+      "venue": "幕張メッセ 全館",
       "conditionLines": [
-        "10:00～17:00"
+        "10:00～17:00（最終16:00）"
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "2/16まで登録無料、以降5,500円。化粧品・ヘアケア・開発・マーケティング展。",
-      "planning": {
-        "planned": false,
-        "interested": false,
-        "ignored": false,
-        "visitDates": []
-      },
-      "_kinds": [
-        "exhibition"
-      ]
+      "nightText": "出展企業・こだわり食品フェアの招待コード配布待ち。来場登録1月上旬予定。レセプション併催（日程・時間・無料参加可否未公表）。入場料金不明。"
     },
     {
       "id": "evt-gourmetshow-spring-20270224",
@@ -4879,25 +4879,6 @@
       "rating": "",
       "nightTime": "",
       "nightText": "無料登録・招待状請求受付中。合同約3,000社予定。第41回グルメショー、LIFE×DESIGN、LIVING & DESIGN併催。グルメショー前々回36,129人。本人評価：グルメショー／ギフトショー系は以前の印象が良くない。",
-      "_kinds": [
-        "exhibition"
-      ]
-    },
-    {
-      "id": "evt-am-expo-spring-20270226",
-      "date": "2027-02-26",
-      "endDate": "2027-02-28",
-      "dateText": "2月26日(金)～28日(日)",
-      "name": "第10回 資産運用EXPO【春】",
-      "url": "https://www.am-expo.jp/tokyo-1/ja-jp.html",
-      "venue": "東京ビッグサイト 南1・2ホール",
-      "conditionLines": [
-        "10:00～18:00（最終日17:00終了）",
-        "一般参加可"
-      ],
-      "rating": "",
-      "nightTime": "",
-      "nightText": "povoの番号使用予定。\n来場無料。株フェス併催（2/26～27）。",
       "_kinds": [
         "exhibition"
       ]
@@ -4923,6 +4904,25 @@
         "ignored": false,
         "visitDates": []
       },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-am-expo-spring-20270226",
+      "date": "2027-02-26",
+      "endDate": "2027-02-28",
+      "dateText": "2月26日(金)～28日(日)",
+      "name": "第10回 資産運用EXPO【春】",
+      "url": "https://www.am-expo.jp/tokyo-1/ja-jp.html",
+      "venue": "東京ビッグサイト 南1・2ホール",
+      "conditionLines": [
+        "10:00～18:00（最終日17:00終了）",
+        "一般参加可"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "povoの番号使用予定。\n来場無料。株フェス併催（2/26～27）。",
       "_kinds": [
         "exhibition"
       ]
@@ -5033,6 +5033,30 @@
       ]
     },
     {
+      "id": "evt-smart-logistics-dx-20270317",
+      "date": "2027-03-17",
+      "endDate": "2027-03-19",
+      "dateText": "3月17日(水)～19日(金)",
+      "name": "スマート物流EXPO／製造業DX展＋／建設DX展＋",
+      "url": "https://www.smart-logistic.jp/tokyo/ja-jp.html",
+      "venue": "東京ビッグサイト 南1～4ホール（主催者予定図）",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "3展共通登録。登録無料との業界媒体案内あり、主催者の東京展料金詳細未確認。380社・3万人予定（出展資料）。現場DX交流会案内あり、日時・条件要確認。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
       "id": "evt-health-care-show-tokyo-20270317",
       "date": "2027-03-17",
       "endDate": "2027-03-19",
@@ -5070,30 +5094,6 @@
       "rating": "",
       "nightTime": "",
       "nightText": "登録・招待状で無料（ISIEX）、その他1,000円。ファイアテック・グリーンインフラ産業展併催。合同展内の個別配置未確認。",
-      "planning": {
-        "planned": false,
-        "interested": false,
-        "ignored": false,
-        "visitDates": []
-      },
-      "_kinds": [
-        "exhibition"
-      ]
-    },
-    {
-      "id": "evt-smart-logistics-dx-20270317",
-      "date": "2027-03-17",
-      "endDate": "2027-03-19",
-      "dateText": "3月17日(水)～19日(金)",
-      "name": "スマート物流EXPO／製造業DX展＋／建設DX展＋",
-      "url": "https://www.smart-logistic.jp/tokyo/ja-jp.html",
-      "venue": "東京ビッグサイト 南1～4ホール（主催者予定図）",
-      "conditionLines": [
-        "10:00～17:00"
-      ],
-      "rating": "",
-      "nightTime": "",
-      "nightText": "3展共通登録。登録無料との業界媒体案内あり、主催者の東京展料金詳細未確認。380社・3万人予定（出展資料）。現場DX交流会案内あり、日時・条件要確認。",
       "planning": {
         "planned": false,
         "interested": false,
