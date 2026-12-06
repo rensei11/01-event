@@ -4943,6 +4943,56 @@
       "nightText": "製パン・製菓展。実演ステージでパン・菓子等の試食体験告知。2025年237社・31,615人。業界媒体では無料、公式の2027年登録受付未確認。"
     },
     {
+      "id": "evt-nikkei-messe-20270302",
+      "date": "2027-03-02",
+      "endDate": "2027-03-05",
+      "dateText": "3月2日(火)～5日(金)",
+      "name": "日経メッセ2027 街づくり・店づくり総合展",
+      "url": "https://messe.nikkei.co.jp/tokyo/",
+      "venue": "東京ビッグサイト 東1～8・西1～4ホール",
+      "conditionLines": [
+        "10:00～17:00（最終16:30）"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "無料登録。約1,200社出展予定。JAPAN SHOP・リテールテック・建築建材・SECURITY SHOW・熱中症対策等。フランチャイズ・人手不足対策・インバウンド展は3/3～5。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-tokyo-marathon-expo-20270304",
+      "date": "2027-03-04",
+      "endDate": "2027-03-06",
+      "dateText": "3月4日(木)～6日(土)",
+      "name": "東京マラソンEXPO 2027",
+      "url": "https://www.marathon.tokyo/expo/",
+      "venue": "東京ビッグサイト 南1～4ホール",
+      "conditionLines": [
+        "10:00～21:00（最終18:00）",
+        "入場締切30分前",
+        "一般参加可"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "入場無料・ランナー以外も可。スポーツ用品・実演。前回76,273人。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
       "id": "evt-foodex-japan-20270309",
       "date": "2027-03-09",
       "endDate": "2027-03-12",
@@ -4972,7 +5022,7 @@
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "ホテル・外食・給食・厨房機器展。無料登録は2026年11月下旬開始予定（既存案内）。",
+      "nightText": "ホテル・外食・給食・厨房機器展。無料登録は2026/12/2開始。",
       "planning": {
         "planned": false,
         "interested": true,
@@ -4989,7 +5039,7 @@
       "dateText": "3月17日(水)～19日(金)",
       "name": "健康博覧会2027 春＋Care Show Japan 2027（同時開催）",
       "url": "https://www.this.ne.jp/",
-      "venue": "東京ビッグサイト 西ホール",
+      "venue": "東京ビッグサイト 西1・2ホール",
       "conditionLines": [
         "10:00～17:00",
         "学生入場不可"
@@ -5001,6 +5051,128 @@
         "planned": false,
         "interested": true,
         "ignored": false
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-isiex-bousai-20270317",
+      "date": "2027-03-17",
+      "endDate": "2027-03-19",
+      "dateText": "3月17日(水)～19日(金)",
+      "name": "国際宇宙産業展ISIEX／防災産業展／G空間EXPO等",
+      "url": "https://biz.nikkan.co.jp/eve/isiex/overview.html",
+      "venue": "東京ビッグサイト 東7・8ホール（宇宙産業展、合同展）",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "登録・招待状で無料（ISIEX）、その他1,000円。ファイアテック・グリーンインフラ産業展併催。合同展内の個別配置未確認。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-smart-logistics-dx-20270317",
+      "date": "2027-03-17",
+      "endDate": "2027-03-19",
+      "dateText": "3月17日(水)～19日(金)",
+      "name": "スマート物流EXPO／製造業DX展＋／建設DX展＋",
+      "url": "https://www.smart-logistic.jp/tokyo/ja-jp.html",
+      "venue": "東京ビッグサイト 南1～4ホール（主催者予定図）",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "3展共通登録。登録無料との業界媒体案内あり、主催者の東京展料金詳細未確認。380社・3万人予定（出展資料）。現場DX交流会案内あり、日時・条件要確認。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-marketing-ecommerce-20270318",
+      "date": "2027-03-18",
+      "endDate": "2027-03-19",
+      "dateText": "3月18日(木)～19日(金)",
+      "name": "マーケティング・テクノロジーフェア東京／イーコマースフェア東京2027",
+      "url": "https://www.tfm-japan.com/",
+      "venue": "東京ビッグサイト 西3・4ホール",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "無料・登録受付中。マーケティング、EC、AI活用等の合同展。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-smart-energy-week-20270324",
+      "date": "2027-03-24",
+      "endDate": "2027-03-26",
+      "dateText": "3月24日(水)～26日(金)",
+      "name": "SMART ENERGY WEEK 春2027／サステナブル経営WEEK",
+      "url": "https://www.wsew.jp/spring/ja-jp.html",
+      "venue": "東京ビッグサイト 東1～8・南1～4ホール",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "登録無料・2総合展共通入場。水素、太陽光、蓄電池、風力、脱炭素経営、循環型経済等。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-motorcycle-show-20270326",
+      "date": "2027-03-26",
+      "endDate": "2027-03-28",
+      "dateText": "3月26日(金)～28日(日)",
+      "name": "第54回 東京モーターサイクルショー2027",
+      "url": "https://www.motorcycleshow.org/outline/",
+      "venue": "東京ビッグサイト 西1～4ホール・アトリウム・西屋上",
+      "conditionLines": [
+        "10:00～18:00（最終17:00）",
+        "初日一般13:00～",
+        "一般参加可"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "前売2,600円、当日3,000円。高校生以下等無料。初日10～13時特別公開。JAFブースのノベルティ告知あり。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
       },
       "_kinds": [
         "exhibition"
