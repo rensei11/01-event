@@ -97,3 +97,51 @@ jobs:
           })().catch(error=>{console.error(error);process.exit(1)});
           JS
           node /tmp/verify-production.cjs
+
+      - name: Verify actual preview Big Sight week arrow geometry and navigation
+        run: |
+          cat > /tmp/verify-bigsight-arrows.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
+                const page=await browser.newPage({viewport,locale:'ja-JP'});
+                const url='https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html');
+                await page.goto(url+'?arrow-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
+                assert.equal(await page.locator('#bigsightWeekPrev svg').count(),1,'Expected updated preview arrow');
+                await page.evaluate(()=>{activeBigSightWeekKey='2027-03-15';openBigSightTrial()});
+                const measures=await page.evaluate(()=>{
+                  const get=(id)=>{
+                    const b=document.getElementById(id),svg=b.querySelector('svg'),p=svg.querySelector('path');
+                    const r=b.getBoundingClientRect(),s=svg.getBoundingClientRect(),v=p.getBBox(),m=p.getScreenCTM(),center=new DOMPoint(v.x+v.width/2,v.y+v.height/2).matrixTransform(m);
+                    return {button:{w:r.width,h:r.height,x:r.x+r.width/2,y:r.y+r.height/2},svg:{w:s.width,h:s.height,x:s.x+s.width/2,y:s.y+s.height/2},ink:{x:center.x,y:center.y},disabled:b.disabled}
+                  };
+                  const c=document.getElementById('bigsightWeekClose').getBoundingClientRect();
+                  return {prev:get('bigsightWeekPrev'),next:get('bigsightWeekNext'),close:{x:c.x+c.width/2,y:c.y+c.height/2},modal:document.querySelector('.bigsight-dialog').getBoundingClientRect().toJSON()};
+                });
+                console.log('ARROW GEOMETRY',viewport.width,JSON.stringify(measures));
+                for(const b of [measures.prev,measures.next]){
+                  assert.equal(b.button.w,32);assert.equal(b.button.h,32);
+                  assert(Math.abs(b.button.x-b.svg.x)<.5 && Math.abs(b.button.y-b.svg.y)<.5,'SVG center offset');
+                  assert(Math.abs(b.button.x-b.ink.x)<.5 && Math.abs(b.button.y-b.ink.y)<.5,'Arrow path center offset');
+                }
+                assert(Math.abs(measures.prev.button.y-measures.next.button.y)<.5 && Math.abs(measures.next.button.y-measures.close.y)<.5,'Button row center offset');
+                await page.locator('#bigsightWeekNext').click();
+                assert.equal(await page.evaluate(()=>activeBigSightWeekKey),'2027-03-22');
+                await page.locator('#bigsightWeekPrev').click();
+                assert.equal(await page.evaluate(()=>activeBigSightWeekKey),'2027-03-15');
+                await page.evaluate(()=>{activeBigSightWeekKey=BIGSIGHT_WEEK_KEYS[0];openBigSightTrial()});
+                assert(await page.locator('#bigsightWeekPrev').isDisabled());
+                await page.evaluate(()=>{activeBigSightWeekKey=BIGSIGHT_WEEK_KEYS.at(-1);openBigSightTrial()});
+                assert(await page.locator('#bigsightWeekNext').isDisabled());
+                await page.locator('#bigsightWeekClose').click();
+                assert(await page.locator('#bigsightWeekModal').isHidden());
+                console.log('ARROW PASS',viewport.width);
+                await page.close();
+              }
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/verify-bigsight-arrows.cjs
