@@ -150,3 +150,56 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node /tmp/verify-bigsight-arrows.cjs
+
+      - name: Verify preview week buttons in all four actual tabs
+        run: |
+          cat > /tmp/verify-bigsight-tabs.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
+                const page=await browser.newPage({viewport,locale:'ja-JP'});
+                const url='https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html');
+                let deployed=false;
+                for(let i=0;i<25;i++){
+                  await page.goto(url+'?tabs-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
+                  if(await page.evaluate(()=>typeof upcomingWeekHeaderHtml==='function'&&upcomingWeekHeaderHtml('2026-12-07',4).includes('colspan="4"'))){deployed=true;break;}
+                  await page.waitForTimeout(3000);
+                }
+                assert(deployed,'Preview tab update not deployed');
+                await page.locator('#loadStatus').filter({hasText:'読込完了'}).waitFor({timeout:60000});
+                for(const tab of ['all','upcoming','planned','attended']){
+                  await page.locator('button[data-mode="'+tab+'"]').click();
+                  const result=await page.evaluate(()=>{
+                    const known=new Map(BIGSIGHT_WEEK_KEYS.map(k=>[weekLabel(k),k]));
+                    return [...document.querySelectorAll('#body tr.week')].map(tr=>{
+                      const td=tr.querySelector('td'),b=td.querySelector('.bigsight-week-btn');
+                      const label=td.querySelector('.week-cell-wrap>span')?.textContent||td.textContent;
+                      return {label,expected:known.get(label)||null,actual:b?.dataset.bigsightWeek||null,buttons:td.querySelectorAll('.bigsight-week-btn').length,columns:td.colSpan};
+                    });
+                  });
+                  assert(result.length>0,'No actual week rows in '+tab);
+                  const eligible=result.filter(x=>x.expected);
+                  assert(eligible.length>0,'No actual covered weeks in '+tab);
+                  for(const x of result){
+                    assert.equal(x.actual,x.expected,tab+' '+x.label);
+                    assert.equal(x.buttons,x.expected?1:0);
+                    assert.equal(x.columns,tab==='attended'?4:5);
+                  }
+                  const key=eligible[0].expected;
+                  await page.locator('#body .bigsight-week-btn[data-bigsight-week="'+key+'"]').first().click();
+                  assert.equal(await page.evaluate(()=>activeBigSightWeekKey),key);
+                  assert(await page.locator('#bigsightWeekModal').isVisible());
+                  await page.locator('#bigsightWeekClose').click();
+                  assert(await page.locator('#bigsightWeekModal').isHidden());
+                  assert.equal(await page.evaluate(()=>mode),tab);
+                  console.log('TAB PASS',viewport.width,tab,'weeks',result.length,'buttons',eligible.length);
+                }
+                await page.close();
+              }
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/verify-bigsight-tabs.cjs
