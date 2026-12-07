@@ -165,7 +165,7 @@ jobs:
                 let deployed=false;
                 for(let i=0;i<25;i++){
                   await page.goto(url+'?tabs-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
-                  if(await page.evaluate(()=>typeof upcomingWeekHeaderHtml==='function'&&upcomingWeekHeaderHtml('2026-12-07',4).includes('colspan="4"'))){deployed=true;break;}
+                  if(await page.evaluate(()=>typeof upcomingWeekHeaderHtml==='function'&&upcomingWeekHeaderHtml('2026-12-07',4).includes('colspan="4"')&&[...document.querySelectorAll('style')].some(el=>el.textContent.includes('.week-cell-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;min-height:31px}')))){deployed=true;break;}
                   await page.waitForTimeout(3000);
                 }
                 assert(deployed,'Preview tab update not deployed');
@@ -177,7 +177,8 @@ jobs:
                     return [...document.querySelectorAll('#body tr.week')].map(tr=>{
                       const td=tr.querySelector('td'),b=td.querySelector('.bigsight-week-btn');
                       const label=td.querySelector('.week-cell-wrap>span')?.textContent||td.textContent;
-                      return {label,expected:known.get(label)||null,actual:b?.dataset.bigsightWeek||null,buttons:td.querySelectorAll('.bigsight-week-btn').length,columns:td.colSpan};
+                      const rect=td.getBoundingClientRect(),wrap=td.querySelector('.week-cell-wrap').getBoundingClientRect();
+                      return {label,expected:known.get(label)||null,actual:b?.dataset.bigsightWeek||null,buttons:td.querySelectorAll('.bigsight-week-btn').length,columns:td.colSpan,height:rect.height,width:rect.width,wrapHeight:wrap.height,buttonHeight:b?.getBoundingClientRect().height||0,centerOffset:b?Math.abs(b.getBoundingClientRect().y+b.getBoundingClientRect().height/2-wrap.y-wrap.height/2):0};
                     });
                   });
                   assert(result.length>0,'No actual week rows in '+tab);
@@ -188,6 +189,11 @@ jobs:
                     assert.equal(x.buttons,x.expected?1:0);
                     assert.equal(x.columns,tab==='attended'?4:5);
                   }
+                  const heights=result.map(x=>x.height),widths=result.map(x=>x.width);
+                  assert(Math.max(...heights)-Math.min(...heights)<=1,'Week row height mismatch '+tab+' '+JSON.stringify(heights));
+                  assert(Math.max(...widths)-Math.min(...widths)<=1,'Week row width mismatch '+tab);
+                  assert(result.every(x=>Math.abs(x.wrapHeight-31)<=.1&&x.centerOffset<=.5),'Week content height or button centering mismatch '+tab);
+                  console.log('WEEK SIZE PASS',viewport.width,tab,'height',Math.min(...heights),Math.max(...heights),'width',Math.min(...widths),Math.max(...widths),'button',eligible[0].buttonHeight,'without buttons',result.length-eligible.length);
                   const key=eligible[0].expected;
                   await page.locator('#body .bigsight-week-btn[data-bigsight-week="'+key+'"]').first().click();
                   assert.equal(await page.evaluate(()=>activeBigSightWeekKey),key);
