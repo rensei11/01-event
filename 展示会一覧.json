@@ -5010,6 +5010,32 @@
       ]
     },
     {
+      "id": "evt-japan-sales-conference-20270305",
+      "date": "2027-03-05",
+      "endDate": "2027-03-05",
+      "dateText": "3月5日(金)",
+      "name": "JAPAN SALES CONFERENCE 2027",
+      "url": "https://lp.event.peoplex.jp/japan-sales-conference2027",
+      "venue": "虎ノ門ヒルズフォーラム5階",
+      "conditionLines": [
+        "10:00～20:30（9:30受付）",
+        "懇親会：審査制・従業員300名以上・役職制限あり",
+        "懇親会のみの参加不可"
+      ],
+      "rating": "",
+      "nightTime": "19:00～20:30",
+      "nightText": "Sales Leaders Networking：従業員300名以上の企業の経営層、または営業・営業企画・マーケティング部門の課長以上が対象。審査条件が厳しく、参加資格のリスクが大きいため行かない（2026/12/7本人判断）。\n本体無料・全体2,500人以上見込み。個人事業主・学生は対象外、当日名刺1枚。法人メール登録・来場・対象講演1つ以上視聴・アンケート回答でAmazonギフトカード1,000円分。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": true
+      },
+      "_kinds": [
+        "exhibition",
+        "gathering"
+      ]
+    },
+    {
       "id": "evt-foodex-japan-20270309",
       "date": "2027-03-09",
       "endDate": "2027-03-12",
