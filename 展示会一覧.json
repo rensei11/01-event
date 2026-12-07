@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-06-web",
+  "dataVersion": "2026-12-07-web",
   "year": 2026,
   "events": [
     {
@@ -4937,16 +4937,19 @@
       "id": "evt-mobac-show-20270302",
       "date": "2027-03-02",
       "endDate": "2027-03-05",
-      "dateText": "3月2日(火)～5日(金)",
+      "dateText": "3月2日(火)～3月5日(金)",
       "name": "2027モバックショウ(第30回国際製パン製菓関連産業展)",
-      "url": "https://www.mobacshow.com/wp/wp-content/uploads/2026/01/fcc87b19ab0cde89869fd20ac2bae195.pdf",
+      "url": "https://www.mobacshow.com/",
       "venue": "幕張メッセ 国際展示場4～8ホール",
       "conditionLines": [
         "10:00～17:00"
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "製パン・製菓展。実演ステージでパン・菓子等の試食体験告知。2025年237社・31,615人。業界媒体では無料、公式の2027年登録受付未確認。"
+      "nightText": "製パン・製菓展。実演ステージでパン・菓子等の試食体験告知。2025年237社・31,615人。業界媒体では無料、公式の2027年登録受付未確認。",
+      "_kinds": [
+        "exhibition"
+      ]
     },
     {
       "id": "evt-nikkei-messe-20270302",
