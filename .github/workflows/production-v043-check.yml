@@ -151,7 +151,7 @@ jobs:
           JS
           node /tmp/verify-bigsight-arrows.cjs
 
-      - name: Verify preview week buttons in all four actual tabs
+      - name: Verify production and preview week buttons and sizes in all four actual tabs
         run: |
           cat > /tmp/verify-bigsight-tabs.cjs <<'JS'
           const {chromium}=require(process.cwd()+'/node_modules/playwright');
@@ -159,16 +159,16 @@ jobs:
           (async()=>{
             const browser=await chromium.launch({headless:true});
             try{
-              for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
+              for(const url of ['https://rensei11.github.io/01-event/','https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html')]) for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
                 const page=await browser.newPage({viewport,locale:'ja-JP'});
-                const url='https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html');
                 let deployed=false;
                 for(let i=0;i<25;i++){
                   await page.goto(url+'?tabs-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
                   if(await page.evaluate(()=>typeof upcomingWeekHeaderHtml==='function'&&upcomingWeekHeaderHtml('2026-12-07',4).includes('colspan="4"')&&[...document.querySelectorAll('style')].some(el=>el.textContent.includes('.week-cell-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;min-height:31px}')))){deployed=true;break;}
                   await page.waitForTimeout(3000);
                 }
-                assert(deployed,'Preview tab update not deployed');
+                assert(deployed,'Tab update not deployed: '+url);
+                console.log('WEEK TARGET',url,viewport.width);
                 await page.locator('#loadStatus').filter({hasText:'読込完了'}).waitFor({timeout:60000});
                 for(const tab of ['all','upcoming','planned','attended']){
                   await page.locator('button[data-mode="'+tab+'"]').click();
