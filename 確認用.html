@@ -1938,12 +1938,12 @@ function bigsightActiveHolidays(){
   return [];
 }
 
-function upcomingWeekHeaderHtml(iso){
+function upcomingWeekHeaderHtml(iso,columns=5){
   const key=weekKey(iso);
   const button=BIGSIGHT_WEEK_KEYS.includes(key)
     ?'<button class="bigsight-week-btn" type="button" data-bigsight-week="'+esc(key)+'">ビッグサイト使用状況</button>'
     :'';
-  return '<tr class="week"><td colspan="5"><div class="week-cell-wrap"><span>'+esc(weekLabel(iso))+'</span>'+button+'</div></td></tr>';
+  return '<tr class="week"><td colspan="'+columns+'"><div class="week-cell-wrap"><span>'+esc(weekLabel(iso))+'</span>'+button+'</div></td></tr>';
 }
 function bigsightTrialBlockAt(hall,date){
   for(const block of bigsightActiveBlocks()){
@@ -3405,7 +3405,7 @@ function render(){
         month=m;week='';
       }
       if(w!==week){
-        html+='<tr class="week"><td colspan="4">'+esc(weekLabel(d))+'</td></tr>';
+        html+=upcomingWeekHeaderHtml(d,4);
         week=w;
       }
       const same=[];
@@ -3468,7 +3468,7 @@ function render(){
         month=m;week='';
       }
       if(w!==week){
-        html+='<tr class="week"><td colspan="5">'+esc(weekLabel(sortDate))+'</td></tr>';
+        html+=upcomingWeekHeaderHtml(sortDate);
         week=w;
       }
       if(items[i].unknown){
@@ -3499,7 +3499,7 @@ function render(){
       month=m;week='';
     }
     if(w!==week){
-      html+='<tr class="week"><td colspan="5">'+esc(weekLabel(d))+'</td></tr>';
+      html+=upcomingWeekHeaderHtml(d);
       week=w;
     }
     html+=row(e);
