@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-07-web",
+  "dataVersion": "2026-12-09-web",
   "year": 2026,
   "events": [
     {
@@ -4512,8 +4512,8 @@
       "source": "2026年 企業展示会簡易レポ.xlsx",
       "sourceExcel": true,
       "planning": {
-        "planned": false,
-        "interested": true,
+        "planned": true,
+        "interested": false,
         "ignored": false,
         "visitDates": []
       }
