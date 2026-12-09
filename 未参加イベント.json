@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-06-web",
+  "dataVersion": "2026-12-09-web",
   "year": 2026,
   "events": [
     {
@@ -1367,6 +1367,19 @@
       "url": "https://www.intersystems.com/jp/events/intersystems-japan-forum-2026/",
       "venue": "KABUTO ONE HALL & CONFERENCE（日本橋兜町・茅場町駅直結、4階）",
       "category": "gathering",
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "nameCodes": []
+    },
+    {
+      "id": "xls-x-a32b8cf0b2c2",
+      "date": "2026-12-08",
+      "endDate": "2026-12-09",
+      "dateText": "12月8日(火)～9日(水)",
+      "name": "2026“よい仕事おこし”フェア",
+      "url": "https://yoishigotookoshifair.jp/",
+      "venue": "東京ビッグサイト 南3・4ホール",
+      "category": "exhibition",
       "attendanceStatus": "not_attended",
       "visitDates": [],
       "nameCodes": []
