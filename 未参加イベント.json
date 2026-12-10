@@ -1409,6 +1409,19 @@
       "attendanceStatus": "not_attended",
       "visitDates": [],
       "nameCodes": []
+    },
+    {
+      "id": "evt-cisco-connect-japan-20261210",
+      "date": "2026-12-10",
+      "endDate": "2026-12-10",
+      "dateText": "12月10日(木)",
+      "name": "Cisco Connect 2026 Japan",
+      "url": "https://www.cisco.com/site/jp/ja/learn/events/cisco-connect/index.html",
+      "venue": "東京ミッドタウン・ホール（六本木）",
+      "category": "gathering",
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "nameCodes": []
     }
   ]
 }
