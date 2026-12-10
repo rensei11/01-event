@@ -1383,6 +1383,19 @@
       "attendanceStatus": "not_attended",
       "visitDates": [],
       "nameCodes": []
+    },
+    {
+      "id": "xls-x-d34deeade3a1",
+      "date": "2026-12-09",
+      "endDate": "2026-12-11",
+      "dateText": "12月9日(水)～11日(金)",
+      "name": "SEMICON Japan 2026",
+      "url": "https://www.semiconjapan.org/jp",
+      "venue": "東京ビッグサイト 東1-3・7・8ホール、西1-4ホール",
+      "category": "exhibition",
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "nameCodes": []
     }
   ]
 }

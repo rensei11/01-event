@@ -4543,7 +4543,10 @@
         "interested": true,
         "ignored": false,
         "visitDates": []
-      }
+      },
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "historySource": "終了処理"
     },
     {
       "id": "xls-x-d3ff12478240",
