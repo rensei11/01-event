@@ -1411,6 +1411,32 @@
       "nameCodes": []
     },
     {
+      "id": "evt-sepex-yearend-20261209",
+      "date": "2026-12-09",
+      "endDate": "",
+      "dateText": "12月9日(水)",
+      "name": "SEPEX 2026年末イベント",
+      "url": "https://sepex.jp/event/sepex-20261209-206/detail",
+      "venue": "KANDA SQUARE 2階 SQUARE HALL",
+      "category": "gathering",
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "nameCodes": []
+    },
+    {
+      "id": "xls-x-d3ff12478240",
+      "date": "2026-12-09",
+      "endDate": "2026-12-11",
+      "dateText": "12月9日(水)～11日(金)",
+      "name": "Wellness Tokyo 2026",
+      "url": "https://wellnesstokyo.com/",
+      "venue": "有明GYM-EX",
+      "category": "exhibition",
+      "attendanceStatus": "not_attended",
+      "visitDates": [],
+      "nameCodes": []
+    },
+    {
       "id": "evt-cisco-connect-japan-20261210",
       "date": "2026-12-10",
       "endDate": "2026-12-10",
