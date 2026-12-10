@@ -2954,7 +2954,13 @@
       },
       "_kinds": [
         "gathering"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-09"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-evt-ndv-ttw-5-20261209"
     },
     {
       "id": "evt-cisco-connect-japan-20261210",
