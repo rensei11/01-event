@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-09-web",
+  "dataVersion": "2026-12-10-web",
   "year": 2026,
   "events": [
     {
@@ -4593,7 +4593,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-09"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-0283ca63ae18"
     },
     {
       "id": "xls-x-b0b131020cd0",
