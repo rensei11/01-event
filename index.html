@@ -2307,7 +2307,7 @@ function endDayLabel(iso){
   const d=new Date(iso+'T00:00:00'),w=['日','月','火','水','木','金','土'];
   return (d.getMonth()+1)+'/'+d.getDate()+'('+w[d.getDay()]+')';
 }
-function endDraftFor(e){
+function endDraftBase(e){
   const o=officialEvent(e),rr=reportFor(o);
   const base={
     status:o.attendanceStatus||'',
@@ -2317,7 +2317,33 @@ function endDraftFor(e){
   };
   const saved=endBackups[e.id];
   if(saved&&!endDraftMatchesGitHub(o,saved))Object.assign(base,saved);
-  return Object.assign(base,endDrafts[e.id]||{});
+  return base;
+}
+function endDraftBaseKey(e){
+  return endDraftContentKey({...endDraftBase(e),eventId:e.id});
+}
+function endDraftConflict(e){
+  if(!e)return false;
+  const d=endDrafts[e.id];if(!d)return false;
+  const base=endDraftBase(e),key=endDraftBaseKey(e);
+  if(endDraftContentKey({...base,...d,eventId:e.id})===key)return false;
+  if(typeof d.baseKey==='string')return d.baseKey!==key;
+  return !!base.status;
+}
+function endDraftFor(e){
+  const base=endDraftBase(e);
+  return endDraftConflict(e)?base:Object.assign(base,endDrafts[e.id]||{});
+}
+function persistEndDraft(e,d){
+  if(endDraftConflict(e)){
+    const key=END_DRAFTS_KEY+'-conflict-backup';
+    let archived={};try{archived=JSON.parse(localStorage.getItem(key)||'{}')}catch(_){}
+    if(!archived||typeof archived!=='object'||Array.isArray(archived))archived={};
+    archived[e.id]=[...(Array.isArray(archived[e.id])?archived[e.id]:[]),endDrafts[e.id]];
+    localStorage.setItem(key,JSON.stringify(archived));
+  }
+  endDrafts[e.id]={...d,baseKey:endDraftBaseKey(e)};
+  localStorage.setItem(END_DRAFTS_KEY,JSON.stringify(endDrafts));
 }
 function renderEndProcessList(){
   const list=endProcessSingle?events.filter(e=>e.id===selectedEndEventId):endProcessingEvents();
@@ -2343,6 +2369,7 @@ function renderEndProcessForm(){
   endProcessFormWrap.innerHTML=
     '<div class="end-form-title">'+esc(o.name)+'</div>'+
     '<div class="end-form-venue">'+esc(o.venue||'会場未入力')+' / '+esc(compactRangeText(o))+'</div>'+
+    (endDraftConflict(e)?'<div class="end-saved-backup-note">この端末の古い下書きと正式な記録が異なるため、正式な記録を表示しています。古い下書きは保持されています。<br><button type="button" id="endRestoreLocalDraft">古い下書きを表示</button></div>':'')+
     (usingSavedBackup?'<div class="end-saved-backup-note">GitHubには保存済みです。公開ページへの反映待ちのため、保存済み内容を表示しています。再保存は不要です。</div>':'')+
     '<div class="end-field"><span class="end-label">結果</span><div class="end-choice">'+
       '<label><input type="radio" name="endAttendance" value="attended" '+(d.status==='attended'?'checked':'')+'>参加した</label>'+
@@ -2361,8 +2388,8 @@ function collectEndDraft(){
     visitDates:[...endProcessFormWrap.querySelectorAll('.end-visit-check:checked')].map(x=>x.value).sort(),
     venue:o.venue||'',url:o.url||'',conditionText:conditionLines(o).join('\n'),personName:(choice&&choice.value==='not_attended')?'':personLines(o).join(' / '),
     preRating:o.rating||'',nightTime:o.nightTime||'',nightText:o.nightText||'',
-    rating:endProcessFormWrap.querySelector('#endRating')?.value||d.rating||'',
-    report:endProcessFormWrap.querySelector('#endReport')?.value||d.report||'',
+    rating:endProcessFormWrap.querySelector('#endRating')?.value??d.rating??'',
+    report:endProcessFormWrap.querySelector('#endReport')?.value??d.report??'',
     schemaVersion:2,updatedAt:new Date().toISOString()
   };
 }
@@ -2384,14 +2411,15 @@ function pendingEndDraftEntries(){
   return Object.values(endDrafts).filter(d=>{
     if(!endDraftReady(d))return false;
     const e=events.find(x=>x.id===d.eventId);
-    return !!e&&!endDraftMatchesGitHub(e,d);
+    return !!e&&!endDraftConflict(e)&&!endDraftMatchesGitHub(e,d);
   });
 }
 function endDraftSavePayload(d){
   const e=events.find(x=>x.id===d.eventId);if(!e)return null;
   const o=officialEvent(e),status=String(d.status||'');
+  const {baseKey,...payload}=d;
   return {
-    ...d,
+    ...payload,
     eventId:o.id,
     name:o.name,
     eventName:o.name,
@@ -2443,18 +2471,19 @@ async function saveEndBatchToGitHub(){
 }
 function saveEndDraft(showMessage){
   const d=collectEndDraft();if(!d)return;
-  endDrafts[d.eventId]=d;localStorage.setItem(END_DRAFTS_KEY,JSON.stringify(endDrafts));
+  const e=events.find(x=>x.id===d.eventId);if(!e)return;
+  persistEndDraft(e,d);
   refreshEndBatchSave();
 }
 function saveEndDraftIfNeeded(){
   const d=collectEndDraft();if(!d)return;
-  const b=endBackups[d.eventId];
-  if(b&&endDraftContentKey(b)===endDraftContentKey(d)){
+  const e=events.find(x=>x.id===d.eventId);if(!e||endDraftConflict(e))return;
+  if(endDraftBaseKey(e)===endDraftContentKey(d)){
     if(endDrafts[d.eventId]){delete endDrafts[d.eventId];localStorage.setItem(END_DRAFTS_KEY,JSON.stringify(endDrafts));}
     refreshEndBatchSave();
     return;
   }
-  endDrafts[d.eventId]=d;localStorage.setItem(END_DRAFTS_KEY,JSON.stringify(endDrafts));
+  persistEndDraft(e,d);
   refreshEndBatchSave();
 }
 function endDraftMatchesGitHub(e,d){
@@ -3543,7 +3572,18 @@ endProcessModal.addEventListener('click',e=>{if(e.target===endProcessModal)close
 endProcessList.addEventListener('click',e=>{const b=e.target.closest('.end-event-btn');if(!b)return;saveEndDraftIfNeeded();selectedEndEventId=b.dataset.endId;renderEndProcessList();});
 endProcessFormWrap.addEventListener('input',()=>saveEndDraft(false));
 endProcessFormWrap.addEventListener('change',()=>saveEndDraft(false));
-endProcessFormWrap.addEventListener('click',async e=>{if(e.target.id==='endGitHubSave'){await saveEndToGitHub();return;}});
+endProcessFormWrap.addEventListener('click',async e=>{
+  if(e.target.id==='endRestoreLocalDraft'){
+    const item=events.find(x=>x.id===selectedEndEventId);
+    if(item&&endDraftConflict(item)){
+      if(!confirm('古い下書きを表示します。GitHubへ保存するまでは正式な記録は変更されません。続けますか？'))return;
+      persistEndDraft(item,endDrafts[item.id]);
+      renderEndProcessForm();refreshEndBatchSave();
+    }
+    return;
+  }
+  if(e.target.id==='endGitHubSave'){await saveEndToGitHub();return;}
+});
 endBatchSave.addEventListener('click',saveEndBatchToGitHub);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!endProcessModal.hidden)closeEndProcess();});
 document.getElementById('body').addEventListener('click',e=>{
