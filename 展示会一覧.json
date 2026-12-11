@@ -4685,11 +4685,13 @@
       "id": "xls-x-03eec2719c05",
       "date": "2026-12-16",
       "endDate": "2026-12-18",
-      "dateText": "12月16日(水)～18日(金)",
+      "dateText": "12月16日(水)～12月18日(金)",
       "name": "東京ケアウィーク’26",
       "url": "http://careweek.jp/",
       "venue": "東京ビッグサイト 東1-3ホール",
-      "conditionLines": [],
+      "conditionLines": [
+        "名前コード：久保 直輝"
+      ],
       "rating": "",
       "nightTime": "",
       "nightText": "",
@@ -4700,7 +4702,10 @@
         "interested": true,
         "ignored": false,
         "visitDates": []
-      }
+      },
+      "_kinds": [
+        "exhibition"
+      ]
     },
     {
       "id": "xls-x-40cab0290aa7",
