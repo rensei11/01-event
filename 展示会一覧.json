@@ -4707,7 +4707,9 @@
         "planned": false,
         "interested": true,
         "ignored": false,
-        "visitDates": []
+        "visitDates": [
+          "2026-12-17"
+        ]
       },
       "_kinds": [
         "exhibition"
