@@ -4726,12 +4726,7 @@
       "nightTime": "",
       "nightText": "",
       "source": "2026年 企業展示会簡易レポ.xlsx",
-      "sourceExcel": true,
-      "planning": {
-        "planned": false,
-        "interested": false,
-        "ignored": true
-      }
+      "sourceExcel": true
     },
     {
       "id": "evt-japanaccess-spring-fc-east-20270113",
