@@ -209,3 +209,68 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           node /tmp/verify-bigsight-tabs.cjs
+
+      - name: Verify preview remembers selected month separately for each year
+        run: |
+          cat > /tmp/verify-year-month.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              for(const viewport of [{width:1280,height:900},{width:390,height:844}]){
+                const page=await browser.newPage({viewport,locale:'ja-JP'});
+                const url='https://rensei11.github.io/01-event/'+encodeURIComponent('確認用.html');
+                let deployed=false;
+                for(let i=0;i<25;i++){
+                  await page.goto(url+'?year-month-check='+Date.now(),{waitUntil:'domcontentloaded',timeout:60000});
+                  if(await page.evaluate(()=>typeof listStartMonthByYear==='object')){deployed=true;break;}
+                  await page.waitForTimeout(3000);
+                }
+                assert(deployed,'Year month memory not deployed');
+                const loaded=()=>page.locator('#loadStatus').filter({hasText:'読込完了'}).waitFor({timeout:60000});
+                await loaded();
+                const year=page.locator('#calendarYear');
+                const month=m=>page.locator('#monthJump button[data-month="'+m+'"]');
+                const check=async(y,m)=>{
+                  assert.equal(await year.inputValue(),String(y));
+                  assert.equal(await page.locator('#monthJump button.active').getAttribute('data-month'),String(m));
+                  const state=await page.evaluate(()=>({year:listStartYear,month:listStartMonth,baseYear:calendarBaseYear,baseMonth:calendarBaseMonth,months:[...document.querySelectorAll('#body tr.month')].map(el=>el.dataset.month)}));
+                  assert.equal(state.year,y);assert.equal(state.month,m);
+                  if(m>0){
+                    assert.equal(state.baseYear,y);assert.equal(state.baseMonth,m);
+                    const key=y+'-'+String(m).padStart(2,'0');
+                    assert(state.months.length>0&&state.months.every(x=>x>=key),'List start not respected '+key);
+                  }
+                };
+                await page.locator('button[data-mode="all"]').click();
+                await year.selectOption('2026');await month(12).click();await check(2026,12);
+                await year.selectOption('2027');await check(2027,0);
+                await month(4).click();await check(2027,4);
+                await year.selectOption('2026');await check(2026,12);
+                await page.reload({waitUntil:'domcontentloaded'});await loaded();await check(2026,12);
+                await year.selectOption('2027');await check(2027,4);
+                await month(0).click();await check(2027,0);
+                await year.selectOption('2026');await check(2026,12);
+                await year.selectOption('2027');await check(2027,0);
+                await page.reload({waitUntil:'domcontentloaded'});await loaded();await check(2027,0);
+                assert(await page.evaluate(()=>passesListStart('2026-01-01')),'All period must remain all years');
+                await year.selectOption('2026');await check(2026,12);
+                // Test migration from the previous saved UI format in an isolated browser.
+                await page.evaluate(()=>{
+                  const saved=JSON.parse(localStorage.getItem(UI_STATE_KEY));
+                  delete saved.listStartMonthByYear;
+                  saved.listStartYear=2026;saved.listStartMonth=11;saved.calendarBaseYear=2026;saved.calendarBaseMonth=11;
+                  localStorage.setItem(UI_STATE_KEY,JSON.stringify(saved));
+                });
+                await page.reload({waitUntil:'domcontentloaded'});await loaded();await check(2026,11);
+                await year.selectOption('2027');await check(2027,0);
+                await month(5).click();await check(2027,5);
+                await year.selectOption('2026');await check(2026,11);
+                console.log('YEAR MONTH MEMORY PASS',viewport.width,'switch/reload/all-period/legacy');
+                await page.close();
+              }
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/verify-year-month.cjs
