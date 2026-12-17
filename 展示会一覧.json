@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-15-web",
+  "dataVersion": "2026-12-17-web",
   "year": 2026,
   "events": [
     {
@@ -5325,6 +5325,30 @@
       ]
     },
     {
+      "id": "evt-startup-japan-20270427",
+      "date": "2027-04-27",
+      "endDate": "2027-04-28",
+      "dateText": "4月27日(火)～4月28日(水)",
+      "name": "Startup JAPAN EXPO 2027 春（併催展含む）",
+      "url": "https://eight-event.8card.net/lp/startup-japan/2027spring/",
+      "venue": "東京ビッグサイト 西1・2／南1～4（併催展含む）",
+      "conditionLines": [
+        "10:00～17:00（本展予定）"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "本展は西1・2。現地看板の合同開催は西1・2・南1～4。併催：FUNDeal、製造業AI・DX EXPO、物流&SCM変革テックEXPO、新規事業大会議。600社・18,000人予定（併催含む）。無料参加条件・交流会詳細未確認。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
       "id": "evt-world-of-coffee-tokyo-20270428",
       "date": "2027-04-28",
       "endDate": "2027-05-01",
@@ -5348,6 +5372,30 @@
       ]
     },
     {
+      "id": "evt-eight-expo-industries-20270513",
+      "date": "2027-05-13",
+      "endDate": "2027-05-14",
+      "dateText": "5月13日(木)～5月14日(金)",
+      "name": "Eight EXPO Industries 2027（4展）",
+      "url": "https://eight-event.8card.net/eightexpo/ex/",
+      "venue": "東京国際フォーラム（ホール未確認）",
+      "conditionLines": [
+        "開催時間未確認"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "フィジカルAI実装戦略展、製造AX、物流AX、建設AX。公式出展案内に交流会の記載あり。開催日・会場は現地看板確認。来場登録・無料参加条件・交流会詳細未確認。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
       "id": "evt-jfex-summer-tokyo-20270630",
       "date": "2027-06-30",
       "endDate": "2027-07-02",
@@ -5365,6 +5413,30 @@
         "planned": false,
         "interested": true,
         "ignored": false
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-eight-expo-summer-20270630",
+      "date": "2027-06-30",
+      "endDate": "2027-07-01",
+      "dateText": "6月30日(水)～7月1日(木)",
+      "name": "Eight EXPO 2027 夏（3展）",
+      "url": "https://eight-event.8card.net/eightexpo/tokyo/ee/",
+      "venue": "東京国際フォーラム（ホール未確認）",
+      "conditionLines": [
+        "開催時間未確認"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "AIの実践的な活用展、マーケティングソリューション比較・導入展、営業DX比較・導入展。公式出展案内に交流会の記載あり。日程・会場・URLは現地看板確認（来場ページ本文取得不可）。無料参加条件・交流会詳細未確認。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
       },
       "_kinds": [
         "exhibition"
@@ -5471,6 +5543,30 @@
         "planned": false,
         "interested": true,
         "ignored": false
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-startup-japan-winter-20271214",
+      "date": "2027-12-14",
+      "endDate": "2027-12-15",
+      "dateText": "12月14日(火)～12月15日(水)",
+      "name": "Startup JAPAN 2027 冬（開催予定）",
+      "url": "https://eight-event.8card.net/lp/startup-japan/for-exhibitors/",
+      "venue": "幕張メッセ 展示ホール5・6",
+      "conditionLines": [
+        "開催時間未確認"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "日程・会場は現地の次回開催看板で確認。新規事業大会議・知財戦略EXPO等の表記あり。冬展専用公式ページ・無料参加条件未確認。URLはシリーズ出展案内。",
+      "planning": {
+        "planned": false,
+        "interested": false,
+        "ignored": false,
+        "visitDates": []
       },
       "_kinds": [
         "exhibition"
