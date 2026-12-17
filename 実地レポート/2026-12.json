@@ -204,7 +204,8 @@
       "rating": "F",
       "category": "exhibition",
       "report": "いつもの介護系イベント。特に見るものはなし。",
-      "source": "終了処理"
+      "source": "終了処理",
+      "ratingFlag": "low"
     }
   ]
 }
