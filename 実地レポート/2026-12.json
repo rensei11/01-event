@@ -130,6 +130,24 @@
       "source": "終了処理"
     },
     {
+      "id": "rep-web-evt-datadog-summit-20261216",
+      "date": "2026-12-16",
+      "visitDates": [
+        "2026-12-16"
+      ],
+      "dateText": "12/16",
+      "scheduledDate": "2026-12-16",
+      "scheduledEndDate": "2026-12-16",
+      "scheduledDateText": "12月16日(水)",
+      "name": "Datadog Summit Tokyo 2026",
+      "url": "https://events.datadoghq.com/ja/summits/datadog-summit-tokyo/",
+      "venue": "グランド ハイアット 東京",
+      "rating": "C",
+      "category": "gathering",
+      "report": "16時10分頃到着 ネットワーキング16時半から。 正式な身分証明書が必要だとメールに記載されていたが、受付の際にはQRコード以外の要求はされなかった。 \n\n魚料理（Fish）\n- ロブスターメダリオン　カクテルソース　チーズビスケット\n- 自家製スモークサーモン　ライムのキャラメリゼ　キャビア\n- 鮪のタタキ　クリスピーなパルメザンチーズ添え\n\n肉料理（Meat）\n- 林檎と生ハムのロースト　フレッシュオレガノクリームチーズ\n- 国産牛の串焼き　マスタードバーベキューソース\n- 鴨胸肉のスモーク　洋梨のキャラメリゼとゴルゴンゾーラドルチェ　パンデピス\n\nベジタリアン料理（Vegetarian）\n- 黒トリュフと空豆のアランチーニ　新玉葱のクリーム\n- カネリーニビーンズとオリーブのタルトレット　トマトサルサ　フレッシュバジル\n- 蕎麦粉のサブレ　南瓜　リコッタチーズ　ハーブのサラダ\n\nドリンク\n赤白ワイン　瓶ビール（プレミアムモルツ）ウィスキー（ジョニーウォーカーダブルブラック）\nオレンジジュース　烏龍茶",
+      "source": "終了処理"
+    },
+    {
       "id": "rep-web-xls-x-b0b131020cd0",
       "date": "2026-12-16",
       "visitDates": [
@@ -145,6 +163,42 @@
       "rating": "",
       "category": "exhibition",
       "report": "いつものEight。入場証を発行するのを強制されるため極端なループは出来ない。\nジメックスからバスが出ており10時過ぎに到着。中で見るものは特になし。東7,8ホールで入口が分かれているので時間をおいて各4回計8回入場。\n\n招待コードを入れると相互500円のアマギフ。アシスト8名消化。\n※2027年1月中にメールにてギフトコードをお送りいたします。",
+      "source": "終了処理"
+    },
+    {
+      "id": "rep-web-evt-energy-innovation-20261216-13ex",
+      "date": "2026-12-16",
+      "visitDates": [
+        "2026-12-16"
+      ],
+      "dateText": "12/16",
+      "scheduledDate": "2026-12-16",
+      "scheduledEndDate": "2026-12-18",
+      "scheduledDateText": "12月16日(水)～12月18日(金)",
+      "name": "エネルギーイノベーション総合展(ENEX2027 13展)",
+      "url": "https://www.low-cf.jp/east/",
+      "venue": "東京ビッグサイト 西・南展示棟／会議棟（各展のホール位置は要確認）",
+      "rating": "E",
+      "category": "exhibition",
+      "report": "様々なエネルギー分野のイベントだがほとんど見るものも得るものもない。去年と同じくと東北電力が萩の月を配っていたが1つしか手に入らなかった。",
+      "source": "終了処理"
+    },
+    {
+      "id": "rep-web-xls-x-03eec2719c05",
+      "date": "2026-12-16",
+      "visitDates": [
+        "2026-12-16"
+      ],
+      "dateText": "12/16",
+      "scheduledDate": "2026-12-16",
+      "scheduledEndDate": "2026-12-18",
+      "scheduledDateText": "12月16日(水)～12月18日(金)",
+      "name": "東京ケアウィーク’26",
+      "url": "http://careweek.jp/",
+      "venue": "東京ビッグサイト 東1-3ホール",
+      "rating": "F",
+      "category": "exhibition",
+      "report": "いつもの介護系イベント。特に見るものはなし。",
       "source": "終了処理"
     }
   ]

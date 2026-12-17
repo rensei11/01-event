@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-15-web",
+  "dataVersion": "2026-12-17-web",
   "year": 2026,
   "events": [
     {
@@ -3019,7 +3019,13 @@
       "endDate": "2026-12-16",
       "_kinds": [
         "gathering"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-16"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-evt-datadog-summit-20261216"
     },
     {
       "id": "evt-btob-growth-expo-sales-20270120",
