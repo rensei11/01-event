@@ -4631,7 +4631,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-16"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-b0b131020cd0"
     },
     {
       "id": "xls-x-9d1cc762720c",
