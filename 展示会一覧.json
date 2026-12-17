@@ -4663,7 +4663,13 @@
       },
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "attendanceStatus": "attended",
+      "visitDates": [
+        "2026-12-16"
+      ],
+      "historySource": "終了処理",
+      "sourceReportId": "rep-web-xls-x-9d1cc762720c"
     },
     {
       "id": "evt-energy-innovation-20261216-13ex",
