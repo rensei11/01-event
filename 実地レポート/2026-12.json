@@ -186,7 +186,8 @@
       "rating": "E",
       "category": "exhibition",
       "report": "様々なエネルギー分野のイベントだがほとんど見るものも得るものもない。去年と同じくと東北電力が萩の月を配っていたが1つしか手に入らなかった。",
-      "source": "終了処理"
+      "source": "終了処理",
+      "ratingFlag": "low"
     },
     {
       "id": "rep-web-xls-x-03eec2719c05",
