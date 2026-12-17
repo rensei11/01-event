@@ -429,6 +429,7 @@ let selected=null;
 const calendarToday=new Date();
 let calendarBaseYear=calendarToday.getFullYear(),calendarBaseMonth=calendarToday.getMonth()+1;
 let listStartYear=0,listStartMonth=0;
+let listStartMonthByYear={};
 let nextPlanIndex=0;
 let endDrafts={},endBackups={},eventEditDrafts={},selectedEndEventId='',endProcessSingle=false,selectedEventEditId='',eventEditCreateMode=false,eventEditNewBase=null;
 const endProcessBtn=document.getElementById('endProcessBtn');
@@ -464,6 +465,7 @@ function localYmd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(
 function days(a,b){const out=[],x=new Date(a+'T00:00:00'),y=new Date((b||a)+'T00:00:00');for(let d=new Date(x);d<=y;d.setDate(d.getDate()+1))out.push(localYmd(d));return out}
 function inRange(e,d){return d>=e.date&&d<=(e.endDate||e.date)}
 function saveUiState(){
+  listStartMonthByYear[listStartYear||calendarToday.getFullYear()]=listStartMonth;
   localStorage.setItem(UI_STATE_KEY,JSON.stringify({
     mode,
     kindFilter,
@@ -471,6 +473,7 @@ function saveUiState(){
     highOnly,
     listStartYear,
     listStartMonth,
+    listStartMonthByYear,
     calendarBaseYear,
     calendarBaseMonth
   }));
@@ -485,6 +488,13 @@ function loadUiState(){
     if(typeof v.highOnly==='boolean')highOnly=v.highOnly;
     if(Number.isInteger(v.listStartYear)&&v.listStartYear>=2000&&v.listStartYear<=2100)listStartYear=v.listStartYear;
     if(Number.isInteger(v.listStartMonth)&&v.listStartMonth>=0&&v.listStartMonth<=12)listStartMonth=v.listStartMonth;
+    if(v.listStartMonthByYear&&typeof v.listStartMonthByYear==='object'){
+      for(const [year,month] of Object.entries(v.listStartMonthByYear)){
+        const y=Number(year);
+        if(Number.isInteger(y)&&y>=2000&&y<=2100&&Number.isInteger(month)&&month>=0&&month<=12)listStartMonthByYear[y]=month;
+      }
+    }
+    listStartMonthByYear[listStartYear||calendarToday.getFullYear()]=listStartMonth;
     if(Number.isInteger(v.calendarBaseYear)&&v.calendarBaseYear>=2000&&v.calendarBaseYear<=2100)calendarBaseYear=v.calendarBaseYear;
     if(Number.isInteger(v.calendarBaseMonth)&&v.calendarBaseMonth>=1&&v.calendarBaseMonth<=12)calendarBaseMonth=v.calendarBaseMonth;
   }catch(_){}
@@ -3183,11 +3193,13 @@ function buildMonthCard(year,month,map,nav=''){
   card.appendChild(grid);return card;
 }
 function setTableStartMonth(year,month){
-  if(month===0){
-    listStartYear=0;listStartMonth=0;
-  }else{
-    listStartYear=year;listStartMonth=month;
+  const previousYear=listStartYear||calendarToday.getFullYear();
+  listStartMonthByYear[previousYear]=listStartMonth;
+  listStartYear=year;listStartMonth=month;
+  if(month!==0){
     calendarBaseYear=year;calendarBaseMonth=month;
+  }else if(previousYear!==year){
+    calendarBaseYear=year;calendarBaseMonth=1;
   }
   saveUiState();
   render();
@@ -3680,8 +3692,7 @@ backToTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}
 document.getElementById('calendarYear').addEventListener('change',e=>{
   const y=parseInt(e.target.value,10);
   if(!Number.isFinite(y))return;
-  if(listStartMonth)setTableStartMonth(y,listStartMonth);
-  else{listStartYear=y;saveUiState();renderCalendar();}
+  setTableStartMonth(y,listStartMonthByYear[y]??0);
 });
 
 (async()=>{
