@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-20-web",
+  "dataVersion": "2026-12-21-web",
   "year": 2026,
   "events": [
     {
@@ -4933,31 +4933,6 @@
       }
     },
     {
-      "id": "evt-omnichannel-day-20270217",
-      "date": "2027-02-17",
-      "endDate": "2027-02-17",
-      "dateText": "2月17日(水)",
-      "name": "オムニチャネルDay2027",
-      "url": "https://omniassociation.com/open-programs/open-seminar/omni2027top",
-      "venue": "虎ノ門ヒルズフォーラム",
-      "conditionLines": [
-        "13:00～20:30（12:00受付開始）",
-        "懇親会のみ参加可"
-      ],
-      "rating": "",
-      "nightTime": "19:00～20:30",
-      "nightText": "来場予定1,000人。一般参加可能。詳細プログラム未発表。公式掲載の過去開催写真に懇親会と思われる様子あり（ユーザー確認）。公式申込フォームで19:00～20:30ネットワーキングのみ参加可、紹介者なし可を確認。2027年の飲食内容未確認。主催者は無料オープンイベントと案内。\n2026/2/27同会場・無料・約1,000人来場。2025年・2024年の交流会は数百人参加（協会監事の案内）。\n申込：https://docs.google.com/forms/d/e/1FAIpQLSd1vLiDsRdb__p6tn2MtReU4TJXPHuazwLXsRtSjP6acRfhmQ/viewform\n前年報告：https://dxmagazine.jp/news/omniday202601/\n交流会実績：https://newcommerce.ventures/news/2346/",
-      "planning": {
-        "planned": false,
-        "interested": false,
-        "ignored": false,
-        "visitDates": []
-      },
-      "_kinds": [
-        "exhibition"
-      ]
-    },
-    {
       "id": "evt-gourmetshow-spring-20270224",
       "date": "2027-02-24",
       "endDate": "2027-02-26",
@@ -5444,29 +5419,6 @@
       ]
     },
     {
-      "id": "evt-jfex-summer-tokyo-20270630",
-      "date": "2027-06-30",
-      "endDate": "2027-07-02",
-      "dateText": "6月30日(水)～7月2日(金)",
-      "name": "JFEX SUMMER 2027 第10回 国際 食品・飲料 商談Week",
-      "url": "https://www.jfex.jp/jfex/ja-jp.html",
-      "venue": "東京ビッグサイト（使用ホール未公表）",
-      "conditionLines": [
-        "10:00～17:00"
-      ],
-      "rating": "",
-      "nightTime": "",
-      "nightText": "加工食品・酒類・プレミアム食品・生鮮食品の4展。食品輸出EXPO・食品物流EXPO併催。2027年の登録開始・無料期間・料金未公表。",
-      "planning": {
-        "planned": false,
-        "interested": true,
-        "ignored": false
-      },
-      "_kinds": [
-        "exhibition"
-      ]
-    },
-    {
       "id": "evt-eight-expo-summer-20270630",
       "date": "2027-06-30",
       "endDate": "2027-07-01",
@@ -5485,6 +5437,29 @@
         "interested": false,
         "ignored": false,
         "visitDates": []
+      },
+      "_kinds": [
+        "exhibition"
+      ]
+    },
+    {
+      "id": "evt-jfex-summer-tokyo-20270630",
+      "date": "2027-06-30",
+      "endDate": "2027-07-02",
+      "dateText": "6月30日(水)～7月2日(金)",
+      "name": "JFEX SUMMER 2027 第10回 国際 食品・飲料 商談Week",
+      "url": "https://www.jfex.jp/jfex/ja-jp.html",
+      "venue": "東京ビッグサイト（使用ホール未公表）",
+      "conditionLines": [
+        "10:00～17:00"
+      ],
+      "rating": "",
+      "nightTime": "",
+      "nightText": "加工食品・酒類・プレミアム食品・生鮮食品の4展。食品輸出EXPO・食品物流EXPO併催。2027年の登録開始・無料期間・料金未公表。",
+      "planning": {
+        "planned": false,
+        "interested": true,
+        "ignored": false
       },
       "_kinds": [
         "exhibition"
