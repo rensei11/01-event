@@ -4992,7 +4992,13 @@
       "nightText": "povoの番号使用予定。\n来場無料。株フェス併催（2/26～27）。",
       "_kinds": [
         "exhibition"
-      ]
+      ],
+      "planning": {
+        "planned": false,
+        "interested": true,
+        "ignored": false,
+        "visitDates": []
+      }
     },
     {
       "id": "evt-mobac-show-20270302",
