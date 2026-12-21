@@ -4879,7 +4879,7 @@
       "nightText": "2/16まで登録無料、以降5,500円。化粧品・ヘアケア・開発・マーケティング展。",
       "planning": {
         "planned": false,
-        "interested": false,
+        "interested": true,
         "ignored": false,
         "visitDates": []
       },
