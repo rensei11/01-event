@@ -4967,7 +4967,7 @@
       "nightText": "初開催・来場無料。120社・15,000人予定。株式投資家交流会等を予定（日時・参加条件未確認）。来場登録方法未確認。資産運用EXPO併催。",
       "planning": {
         "planned": false,
-        "interested": false,
+        "interested": true,
         "ignored": false,
         "visitDates": []
       },
