@@ -5335,15 +5335,17 @@
       "date": "2027-04-15",
       "endDate": "",
       "dateText": "4月15日(木)",
-      "name": "Microsoft AI Tour Tokyo 2027 (開催予定)",
-      "url": "https://aitour.microsoft.com/",
-      "venue": "東京都内 (詳細会場未発表)",
+      "name": "Microsoft Frontier Tour Tokyo 2027（旧Microsoft AI Tour）",
+      "url": "https://frontiertour.microsoft.com/flow/microsoft/tour/globallanding/page/globalhome",
+      "venue": "東京（詳細会場未発表）",
       "conditionLines": [
-        "開催時間未確認"
+        "2026/12/25時点：東京開催日（2027/4/15）は公式掲載済み。参加リクエスト受付は未開始。公式ページは「Notify me」（募集開始通知）表示",
+        "参加リクエスト制の招待制。申請後に主催者が参加可否を決定し、申請しても参加できない場合あり",
+        "前回（2026年東京開催）は開催約2か月前に募集開始（Connpass掲載：1/28、開催3/24）。締切日は未確認。今回は開催1か月前までに申請状況を確認する"
       ],
       "rating": "",
       "nightTime": "",
-      "nightText": "協賛企業SoftwareOneの日程表に基づく仮登録。主催者の正式日程・会場・募集・参加条件・料金未確認（2026/10/23時点）。日程出典：https://www.softwareone.com/en/now/softwareone-at-the-microsoft-ai-tour",
+      "nightText": "前回の実際の締切日は不明。2026/3/21の参加者記事では受付終了と記載。ユーザーの記憶では開催約1週間前に気づいた時点で既に締切。",
       "planning": {
         "planned": false,
         "interested": true,
